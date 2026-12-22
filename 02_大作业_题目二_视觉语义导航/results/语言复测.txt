@@ -1,0 +1,16 @@
+llama_context: n_ctx_per_seq (1024) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+请到公交车展板前停车 bus bus 0.989
+去找小狗的照片 dog dog 0.122
+带我去橙子展区 orange orange 0.128
+开到大巴车那边 bus bus 0.14
+去有橘子的地方 orange orange 0.112
+带我去看看那只狗 dog dog 0.085
+请驶向巴士图片 bus bus 0.58
+找到犬类展板并靠近 dog dog 0.085
+我要看橙子，请带路 orange orange 0.161
+请带我去水瓶展板 bottle bottle 0.15
+去看看自行车 unknown unknown 0.086
+先别动 unknown unknown 0.308
+带我去看公共汽车 bus bus 0.083
+找到水果橙子 orange orange 0.105
+到小狗旁停下 dog dog 0.076

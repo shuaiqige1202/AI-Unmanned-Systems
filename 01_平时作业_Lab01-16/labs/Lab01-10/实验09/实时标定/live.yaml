@@ -1,0 +1,26 @@
+image_width: 640
+image_height: 480
+camera_name: lab09_webcam
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [619.04197,   0.     , 328.92682,
+           0.     , 620.16158, 234.22817,
+           0.     ,   0.     ,   1.     ]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [0.096676, -0.523351, 0.000370, 0.005641, 0.875499]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [1., 0., 0.,
+         0., 1., 0.,
+         0., 0., 1.]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [625.74622,   0.     , 330.95984,   0.     ,
+           0.     , 628.44751, 234.02073,   0.     ,
+           0.     ,   0.     ,   1.     ,   0.     ]

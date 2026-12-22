@@ -1,0 +1,64 @@
+[WARN] [1797427881.410819833] [lab09_checker]: No publishers available for topic /left. Using system default QoS for subscriber.
+[WARN] [1797427881.411879879] [lab09_checker]: No publishers available for topic /right. Using system default QoS for subscriber.
+[WARN] [1797427881.412191469] [lab09_checker]: No publishers available for topic /image_raw. Using system default QoS for subscriber.
+*** Added sample 1, p_x = 0.592, p_y = 0.444, p_size = 0.638, skew = 0.112
+01.png samples 1
+*** Added sample 2, p_x = 0.629, p_y = 0.616, p_size = 0.591, skew = 0.150
+02.png samples 2
+*** Added sample 3, p_x = 0.641, p_y = 0.338, p_size = 0.552, skew = 0.011
+03.png samples 3
+*** Added sample 4, p_x = 0.328, p_y = 0.433, p_size = 0.540, skew = 0.167
+04.png samples 4
+*** Added sample 5, p_x = 0.545, p_y = 0.657, p_size = 0.582, skew = 0.359
+05.png samples 5
+*** Added sample 6, p_x = 0.570, p_y = 0.343, p_size = 0.556, skew = 0.376
+06.png samples 6
+07.png samples 6
+08.png samples 6
+*** Added sample 7, p_x = 0.705, p_y = 0.506, p_size = 0.562, skew = 0.180
+09.png samples 7
+*** Added sample 8, p_x = 0.390, p_y = 0.548, p_size = 0.552, skew = 0.057
+10.png samples 8
+11.png samples 8
+GUI coverage ready: False accepted: 8
+mono pinhole calibration...
+D = [0.10993107388610827, 0.05958637957716004, -0.007141940621401215, -0.007782166780840789, -0.8106028771057209]
+K = [2069.2042557521636, 0.0, 921.8491863933497, 0.0, 2070.236652216383, 651.8836392013433, 0.0, 0.0, 1.0]
+R = [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+P = [2111.140869140625, 0.0, 909.7672491025805, 0.0, 0.0, 2117.026611328125, 643.8720351736847, 0.0, 0.0, 0.0, 1.0, 0.0]
+None
+# oST version 5.0 parameters
+
+
+[image]
+
+width
+1920
+
+height
+1440
+
+[lab09_replay]
+
+camera matrix
+2069.204256 0.000000 921.849186
+0.000000 2070.236652 651.883639
+0.000000 0.000000 1.000000
+
+distortion
+0.109931 0.059586 -0.007142 -0.007782 -0.810603
+
+rectification
+1.000000 0.000000 0.000000
+0.000000 1.000000 0.000000
+0.000000 0.000000 1.000000
+
+projection
+2111.140869 0.000000 909.767249 0.000000
+0.000000 2117.026611 643.872035 0.000000
+0.000000 0.000000 1.000000 0.000000
+
+D = [0.10993107388610827, 0.05958637957716004, -0.007141940621401215, -0.007782166780840789, -0.8106028771057209]
+K = [2069.2042557521636, 0.0, 921.8491863933497, 0.0, 2070.236652216383, 651.8836392013433, 0.0, 0.0, 1.0]
+R = [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+P = [2111.140869140625, 0.0, 909.7672491025805, 0.0, 0.0, 2117.026611328125, 643.8720351736847, 0.0, 0.0, 0.0, 1.0, 0.0]

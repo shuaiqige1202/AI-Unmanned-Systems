@@ -1,0 +1,9 @@
+实拍棋盘的 ROS 2 复核
+
+复算只需 Python 3、OpenCV、NumPy、PyYAML。在本目录运行 python3 recheck.py，程序用 accepted.npz 按每张 54 个角点重建 K 和 D，并与 camera_ros.yaml 对照。RMS 为所有标定点的像素重投影均方根误差。
+
+采集途径为相机照片回放。原始 01–11 共 11 张，均为 1920×1440。Humble 的 image_pipeline/camera_calibration 通过 /image_raw 接收 mono8 图像，依次录取 01–06、09、10。完整原片留在本机，公开副本省略含浏览器地址的 04、10，不能用余下 9 张重现相同筛选。camera.log 记录了每次录取与计算结果，启动时订阅器早于发布器，随后收到全部图像。
+
+如持有完整照片，在带桌面的 ROS 2 Humble 下安装 camera_calibration、cv_bridge 和 OpenCV，加载 ROS 环境后进入空目录，用 python3 后接 ros_calibrate.py 的完整路径与原图目录。程序会写出角点、参数、覆盖图与校正预览。请使用独立 ROS 域，避免混入其他相机流。棋盘为 9×6 内角点，以一个方格作单位。
+
+coverage.png 中 X、Y 与倾角的样本变化不足，CALIBRATE 按钮仍灰显。脚本直接调用 do_calibration() 做诊断，没有提交参数到设备。8 张子集和 11 张全量使用不同角点算法，焦距横向相差约 1.9%。拟合误差不能用来判定实际测距精度。要按课堂流程验收，需接入笔记本摄像头，固定焦距，完整展示棋盘并移动到四角，交替远近、左右及上下倾斜，等界面满足覆盖要求再标定、保存，使用独立视角检查直线。

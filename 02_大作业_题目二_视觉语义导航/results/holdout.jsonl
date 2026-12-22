@@ -1,0 +1,15 @@
+{"text": "去公交车图片前面", "truth": "bus", "pred": "bus"}
+{"text": "请帮忙找到那张巴士海报", "truth": "bus", "pred": "bus"}
+{"text": "带路到公共汽车展区", "truth": "bus", "pred": "bus"}
+{"text": "请前往狗狗展区", "truth": "dog", "pred": "unknown"}
+{"text": "我想看一看狗的图片", "truth": "dog", "pred": "dog"}
+{"text": "在哪能看到犬类照片", "truth": "dog", "pred": "dog"}
+{"text": "请在橙子的图片前停车", "truth": "orange", "pred": "orange"}
+{"text": "带我到橘子海报附近", "truth": "orange", "pred": "orange"}
+{"text": "寻找画有橙子的标志", "truth": "orange", "pred": "orange"}
+{"text": "去矿泉水瓶展区", "truth": "bottle", "pred": "unknown"}
+{"text": "带我到水瓶图片附近", "truth": "bottle", "pred": "bottle"}
+{"text": "向水瓶方向行驶", "truth": "bottle", "pred": "bottle"}
+{"text": "请去沙发展区", "truth": "unknown", "pred": "unknown"}
+{"text": "找到电脑", "truth": "unknown", "pred": "unknown"}
+{"text": "暂停任务", "truth": "unknown", "pred": "unknown"}

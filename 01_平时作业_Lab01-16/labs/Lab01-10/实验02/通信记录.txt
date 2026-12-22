@@ -1,0 +1,5 @@
+[INFO] [1796109806.578638013] [greet_client]: hello from lab02, count=1, sum=7
+[INFO] [1796109807.559719053] [greet_client]: hello from lab02, count=2, sum=7
+[INFO] [1796109808.559604709] [greet_client]: hello from lab02, count=3, sum=7
+[INFO] [1796109809.559448773] [greet_client]: hello from lab02, count=4, sum=7
+[INFO] [1796109810.559329914] [greet_client]: hello from lab02, count=5, sum=7

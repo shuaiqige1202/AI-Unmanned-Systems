@@ -1,0 +1,6 @@
+{"id": 0, "truth": "请到有水瓶的桌子旁", "raw": "请到有水平的桌子旁", "normalized": "请到有水瓶的桌子旁", "goal": "bottle@table", "prediction": "bottle@table", "correct": true}
+{"id": 1, "truth": "去有水瓶的桌子旁", "raw": "去有水平的桌子旁", "normalized": "去有水瓶的桌子旁", "goal": "bottle@table", "prediction": "bottle@table", "correct": true}
+{"id": 2, "truth": "请带我去放着橙子的桌子旁", "raw": "请带我去妨着承载的桌子旁", "normalized": "请带我去妨着承载的桌子旁", "goal": "orange@table", "prediction": "unknown", "correct": false}
+{"id": 3, "truth": "去找小狗", "raw": "去找小狗", "normalized": "去找小狗", "goal": "dog", "prediction": "dog", "correct": true}
+{"id": 4, "truth": "不要去有水瓶的桌子旁", "raw": "不要去有水平的桌子旁", "normalized": "不要去有水瓶的桌子旁", "goal": "unknown", "prediction": "unknown", "correct": true}
+{"id": 5, "truth": "请到公交车展板前停车", "raw": "请到公交车展板前停车", "normalized": "请到公交车展板前停车", "goal": "bus", "prediction": "bus", "correct": true}

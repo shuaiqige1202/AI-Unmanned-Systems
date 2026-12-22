@@ -1,0 +1,4084 @@
+/navigate_through_poses
+/navigate_to_pose
+Waiting for an action server to become available...
+Sending goal:
+     pose:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: map
+  pose:
+    position:
+      x: -1.475
+      y: -0.505
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+      w: 1.0
+behavior_tree: ''
+
+Goal accepted with ID: 2e1e3372aca147228db8b45ea13f7460
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 50000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9999332124074578
+      y: -0.4999997557434821
+      z: 0.009787077379027603
+    orientation:
+      x: -3.202340768271089e-06
+      y: 0.0012064541445473993
+      z: 3.620336275200297e-06
+      w: 0.9999992722222529
+navigation_time:
+  sec: 0
+  nanosec: 0
+estimated_time_remaining:
+  sec: 0
+  nanosec: 0
+number_of_recoveries: 0
+distance_remaining: 0.0
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 50000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9999332124074578
+      y: -0.4999997557434821
+      z: 0.009787077379027603
+    orientation:
+      x: -3.202340768271089e-06
+      y: 0.0012064541445473993
+      z: 3.620336275200297e-06
+      w: 0.9999992722222529
+navigation_time:
+  sec: 0
+  nanosec: 0
+estimated_time_remaining:
+  sec: 0
+  nanosec: 0
+number_of_recoveries: 0
+distance_remaining: 0.0
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 84000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.999933251992141
+      y: -0.49999981109214625
+      z: 0.009783873423267668
+    orientation:
+      x: -1.800130486777618e-06
+      y: 0.0012051957958790227
+      z: 3.6506181529348017e-06
+      w: 0.9999992737429994
+navigation_time:
+  sec: 0
+  nanosec: 0
+estimated_time_remaining:
+  sec: 0
+  nanosec: 0
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 84000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.999933251992141
+      y: -0.49999981109214625
+      z: 0.009783873423267668
+    orientation:
+      x: -1.800130486777618e-06
+      y: 0.0012051957958790227
+      z: 3.6506181529348017e-06
+      w: 0.9999992737429994
+navigation_time:
+  sec: 0
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 0
+  nanosec: 0
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 84000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.999933251992141
+      y: -0.49999981109214625
+      z: 0.009783873423267668
+    orientation:
+      x: -1.800130486777618e-06
+      y: 0.0012051957958790227
+      z: 3.6506181529348017e-06
+      w: 0.9999992737429994
+navigation_time:
+  sec: 0
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 0
+  nanosec: 0
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 118000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.999933234083897
+      y: -0.49999986451714223
+      z: 0.009795158493471397
+    orientation:
+      x: -4.7193083774658144e-07
+      y: 0.0012067916672396058
+      z: 3.6781007757696094e-06
+      w: 0.9999992718197952
+navigation_time:
+  sec: 0
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 0
+  nanosec: 0
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 118000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.999933234083897
+      y: -0.49999986451714223
+      z: 0.009795158493471397
+    orientation:
+      x: -4.7193083774658144e-07
+      y: 0.0012067916672396058
+      z: 3.6781007757696094e-06
+      w: 0.9999992718197952
+navigation_time:
+  sec: 0
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 0
+  nanosec: 0
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 118000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.999933234083897
+      y: -0.49999986451714223
+      z: 0.009795158493471397
+    orientation:
+      x: -4.7193083774658144e-07
+      y: 0.0012067916672396058
+      z: 3.6781007757696094e-06
+      w: 0.9999992718197952
+navigation_time:
+  sec: 0
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 0
+  nanosec: 0
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 152000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9987792409253509
+      y: -0.49999991227998847
+      z: 0.00979916047070361
+    orientation:
+      x: 7.750948034726591e-07
+      y: 0.0011682392236794098
+      z: 3.675399525471624e-06
+      w: 0.9999993176012705
+navigation_time:
+  sec: 0
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 0
+  nanosec: 0
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 152000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9987792409253509
+      y: -0.49999991227998847
+      z: 0.00979916047070361
+    orientation:
+      x: 7.750948034726591e-07
+      y: 0.0011682392236794098
+      z: 3.675399525471624e-06
+      w: 0.9999993176012705
+navigation_time:
+  sec: 0
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 0
+  nanosec: 0
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 152000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9987792409253509
+      y: -0.49999991227998847
+      z: 0.00979916047070361
+    orientation:
+      x: 7.750948034726591e-07
+      y: 0.0011682392236794098
+      z: 3.675399525471624e-06
+      w: 0.9999993176012705
+navigation_time:
+  sec: 0
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 0
+  nanosec: 0
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 152000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9987792409253509
+      y: -0.49999991227998847
+      z: 0.00979916047070361
+    orientation:
+      x: 7.750948034726591e-07
+      y: 0.0011682392236794098
+      z: 3.675399525471624e-06
+      w: 0.9999993176012705
+navigation_time:
+  sec: 0
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 0
+  nanosec: 0
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 186000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.996469659691003
+      y: -0.4999999588848228
+      z: 0.009831608328972062
+    orientation:
+      x: 1.9355481881379294e-06
+      y: 0.0011154093066571003
+      z: 3.7353256104216627e-06
+      w: 0.9999993779219964
+navigation_time:
+  sec: 0
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 50
+  nanosec: 784660103
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 186000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.996469659691003
+      y: -0.4999999588848228
+      z: 0.009831608328972062
+    orientation:
+      x: 1.9355481881379294e-06
+      y: 0.0011154093066571003
+      z: 3.7353256104216627e-06
+      w: 0.9999993779219964
+navigation_time:
+  sec: 0
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 50
+  nanosec: 784660103
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 186000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.996469659691003
+      y: -0.4999999588848228
+      z: 0.009831608328972062
+    orientation:
+      x: 1.9355481881379294e-06
+      y: 0.0011154093066571003
+      z: 3.7353256104216627e-06
+      w: 0.9999993779219964
+navigation_time:
+  sec: 0
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 50
+  nanosec: 784660103
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 220000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.993003946062323
+      y: -0.4999999964605599
+      z: 0.009862246165882318
+    orientation:
+      x: 3.006682413230662e-06
+      y: 0.0010653898820805266
+      z: 3.7487293689728555e-06
+      w: 0.9999994324604918
+navigation_time:
+  sec: 0
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 25
+  nanosec: 423245588
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 220000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.993003946062323
+      y: -0.4999999964605599
+      z: 0.009862246165882318
+    orientation:
+      x: 3.006682413230662e-06
+      y: 0.0010653898820805266
+      z: 3.7487293689728555e-06
+      w: 0.9999994324604918
+navigation_time:
+  sec: 0
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 25
+  nanosec: 423245588
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 220000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.993003946062323
+      y: -0.4999999964605599
+      z: 0.009862246165882318
+    orientation:
+      x: 3.006682413230662e-06
+      y: 0.0010653898820805266
+      z: 3.7487293689728555e-06
+      w: 0.9999994324604918
+navigation_time:
+  sec: 0
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 25
+  nanosec: 423245588
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 220000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.993003946062323
+      y: -0.4999999964605599
+      z: 0.009862246165882318
+    orientation:
+      x: 3.006682413230662e-06
+      y: 0.0010653898820805266
+      z: 3.7487293689728555e-06
+      w: 0.9999994324604918
+navigation_time:
+  sec: 0
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 25
+  nanosec: 423245588
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 254000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9883814581287076
+      y: -0.49999992306825586
+      z: 0.009891922364608717
+    orientation:
+      x: 1.4170706990228003e-06
+      y: 0.0010347768471603818
+      z: 3.7310408883228915e-06
+      w: 0.9999994646103307
+navigation_time:
+  sec: 0
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 15
+  nanosec: 261726745
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 254000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9883814581287076
+      y: -0.49999992306825586
+      z: 0.009891922364608717
+    orientation:
+      x: 1.4170706990228003e-06
+      y: 0.0010347768471603818
+      z: 3.7310408883228915e-06
+      w: 0.9999994646103307
+navigation_time:
+  sec: 0
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 15
+  nanosec: 261726745
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 254000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9883814581287076
+      y: -0.49999992306825586
+      z: 0.009891922364608717
+    orientation:
+      x: 1.4170706990228003e-06
+      y: 0.0010347768471603818
+      z: 3.7310408883228915e-06
+      w: 0.9999994646103307
+navigation_time:
+  sec: 0
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 15
+  nanosec: 261726745
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 288000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9826018881568268
+      y: -0.4999996904317244
+      z: 0.009907817932921293
+    orientation:
+      x: -3.95462381313075e-06
+      y: 0.0010298888431604862
+      z: 3.8141780817996337e-06
+      w: 0.9999994696492512
+navigation_time:
+  sec: 0
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 10
+  nanosec: 177438742
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 288000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9826018881568268
+      y: -0.4999996904317244
+      z: 0.009907817932921293
+    orientation:
+      x: -3.95462381313075e-06
+      y: 0.0010298888431604862
+      z: 3.8141780817996337e-06
+      w: 0.9999994696492512
+navigation_time:
+  sec: 0
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 10
+  nanosec: 177438742
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 288000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9826018881568268
+      y: -0.4999996904317244
+      z: 0.009907817932921293
+    orientation:
+      x: -3.95462381313075e-06
+      y: 0.0010298888431604862
+      z: 3.8141780817996337e-06
+      w: 0.9999994696492512
+navigation_time:
+  sec: 0
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 10
+  nanosec: 177438742
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 288000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9826018881568268
+      y: -0.4999996904317244
+      z: 0.009907817932921293
+    orientation:
+      x: -3.95462381313075e-06
+      y: 0.0010298888431604862
+      z: 3.8141780817996337e-06
+      w: 0.9999994696492512
+navigation_time:
+  sec: 0
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 10
+  nanosec: 177438742
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 322000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9757947447956041
+      y: -0.5000015714197935
+      z: 0.00991309010060833
+    orientation:
+      x: -4.775544441901285e-06
+      y: 0.0010484138212143656
+      z: -0.00042391066700680927
+      w: 0.9999993605524956
+navigation_time:
+  sec: 0
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 7
+  nanosec: 310276032
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 322000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9757947447956041
+      y: -0.5000015714197935
+      z: 0.00991309010060833
+    orientation:
+      x: -4.775544441901285e-06
+      y: 0.0010484138212143656
+      z: -0.00042391066700680927
+      w: 0.9999993605524956
+navigation_time:
+  sec: 0
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 7
+  nanosec: 310276032
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 322000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9757947447956041
+      y: -0.5000015714197935
+      z: 0.00991309010060833
+    orientation:
+      x: -4.775544441901285e-06
+      y: 0.0010484138212143656
+      z: -0.00042391066700680927
+      w: 0.9999993605524956
+navigation_time:
+  sec: 0
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 7
+  nanosec: 310276032
+number_of_recoveries: 0
+distance_remaining: 0.5771538615226746
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 356000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9688031057928692
+      y: -0.5000214042903024
+      z: 0.00992640201575223
+    orientation:
+      x: 1.2768891251265603e-05
+      y: 0.0011125235009486548
+      z: -0.0030046203353716766
+      w: 0.9999948671793548
+navigation_time:
+  sec: 0
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 5
+  nanosec: 216629640
+number_of_recoveries: 0
+distance_remaining: 0.5310660004615784
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 356000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9688031057928692
+      y: -0.5000214042903024
+      z: 0.00992640201575223
+    orientation:
+      x: 1.2768891251265603e-05
+      y: 0.0011125235009486548
+      z: -0.0030046203353716766
+      w: 0.9999948671793548
+navigation_time:
+  sec: 0
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 5
+  nanosec: 216629640
+number_of_recoveries: 0
+distance_remaining: 0.5310660004615784
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 356000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9688031057928692
+      y: -0.5000214042903024
+      z: 0.00992640201575223
+    orientation:
+      x: 1.2768891251265603e-05
+      y: 0.0011125235009486548
+      z: -0.0030046203353716766
+      w: 0.9999948671793548
+navigation_time:
+  sec: 0
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 5
+  nanosec: 216629640
+number_of_recoveries: 0
+distance_remaining: 0.5310660004615784
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 390000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.961810839318007
+      y: -0.5000847313391762
+      z: 0.009928956545265552
+    orientation:
+      x: 3.0043072788702708e-05
+      y: 0.0011938476279623664
+      z: -0.005841394606458531
+      w: 0.9999822258091924
+navigation_time:
+  sec: 0
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 4
+  nanosec: 260672048
+number_of_recoveries: 0
+distance_remaining: 0.5310660004615784
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 390000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.961810839318007
+      y: -0.5000847313391762
+      z: 0.009928956545265552
+    orientation:
+      x: 3.0043072788702708e-05
+      y: 0.0011938476279623664
+      z: -0.005841394606458531
+      w: 0.9999822258091924
+navigation_time:
+  sec: 0
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 4
+  nanosec: 260672048
+number_of_recoveries: 0
+distance_remaining: 0.5310660004615784
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 390000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.961810839318007
+      y: -0.5000847313391762
+      z: 0.009928956545265552
+    orientation:
+      x: 3.0043072788702708e-05
+      y: 0.0011938476279623664
+      z: -0.005841394606458531
+      w: 0.9999822258091924
+navigation_time:
+  sec: 0
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 4
+  nanosec: 260672048
+number_of_recoveries: 0
+distance_remaining: 0.5310660004615784
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 390000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.961810839318007
+      y: -0.5000847313391762
+      z: 0.009928956545265552
+    orientation:
+      x: 3.0043072788702708e-05
+      y: 0.0011938476279623664
+      z: -0.005841394606458531
+      w: 0.9999822258091924
+navigation_time:
+  sec: 0
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 4
+  nanosec: 260672048
+number_of_recoveries: 0
+distance_remaining: 0.5310660004615784
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 424000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9548200272467373
+      y: -0.5001829115958287
+      z: 0.00994477596879822
+    orientation:
+      x: 4.049001207981275e-05
+      y: 0.0012625660183074772
+      z: -0.00838574016609037
+      w: 0.999964041178219
+navigation_time:
+  sec: 0
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 3
+  nanosec: 600752418
+number_of_recoveries: 0
+distance_remaining: 0.5310660004615784
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 424000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9548200272467373
+      y: -0.5001829115958287
+      z: 0.00994477596879822
+    orientation:
+      x: 4.049001207981275e-05
+      y: 0.0012625660183074772
+      z: -0.00838574016609037
+      w: 0.999964041178219
+navigation_time:
+  sec: 0
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 3
+  nanosec: 600752418
+number_of_recoveries: 0
+distance_remaining: 0.5310660004615784
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 424000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9548200272467373
+      y: -0.5001829115958287
+      z: 0.00994477596879822
+    orientation:
+      x: 4.049001207981275e-05
+      y: 0.0012625660183074772
+      z: -0.00838574016609037
+      w: 0.999964041178219
+navigation_time:
+  sec: 0
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 3
+  nanosec: 600752418
+number_of_recoveries: 0
+distance_remaining: 0.5310660004615784
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 458000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9482952434011727
+      y: -0.5003099897548217
+      z: 0.009949339714740097
+    orientation:
+      x: 5.063522084961752e-05
+      y: 0.0013100684727566647
+      z: -0.011147168013294052
+      w: 0.999937008917039
+navigation_time:
+  sec: 0
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 3
+  nanosec: 218020901
+number_of_recoveries: 0
+distance_remaining: 0.5310660004615784
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 458000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9482952434011727
+      y: -0.5003099897548217
+      z: 0.009949339714740097
+    orientation:
+      x: 5.063522084961752e-05
+      y: 0.0013100684727566647
+      z: -0.011147168013294052
+      w: 0.999937008917039
+navigation_time:
+  sec: 0
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 3
+  nanosec: 218020901
+number_of_recoveries: 0
+distance_remaining: 0.5310660004615784
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 458000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9482952434011727
+      y: -0.5003099897548217
+      z: 0.009949339714740097
+    orientation:
+      x: 5.063522084961752e-05
+      y: 0.0013100684727566647
+      z: -0.011147168013294052
+      w: 0.999937008917039
+navigation_time:
+  sec: 0
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 3
+  nanosec: 218020901
+number_of_recoveries: 0
+distance_remaining: 0.5310660004615784
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 458000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9482952434011727
+      y: -0.5003099897548217
+      z: 0.009949339714740097
+    orientation:
+      x: 5.063522084961752e-05
+      y: 0.0013100684727566647
+      z: -0.011147168013294052
+      w: 0.999937008917039
+navigation_time:
+  sec: 0
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 3
+  nanosec: 218020901
+number_of_recoveries: 0
+distance_remaining: 0.5310660004615784
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 492000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9417735789452237
+      y: -0.5004717653368653
+      z: 0.00995646896283062
+    orientation:
+      x: 5.8386472579368934e-05
+      y: 0.001310972426581798
+      z: -0.01377282143123279
+      w: 0.9999042890857802
+navigation_time:
+  sec: 0
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 830475969
+number_of_recoveries: 0
+distance_remaining: 0.5060659050941467
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 492000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9417735789452237
+      y: -0.5004717653368653
+      z: 0.00995646896283062
+    orientation:
+      x: 5.8386472579368934e-05
+      y: 0.001310972426581798
+      z: -0.01377282143123279
+      w: 0.9999042890857802
+navigation_time:
+  sec: 0
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 830475969
+number_of_recoveries: 0
+distance_remaining: 0.5060659050941467
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 492000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9417735789452237
+      y: -0.5004717653368653
+      z: 0.00995646896283062
+    orientation:
+      x: 5.8386472579368934e-05
+      y: 0.001310972426581798
+      z: -0.01377282143123279
+      w: 0.9999042890857802
+navigation_time:
+  sec: 0
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 830475969
+number_of_recoveries: 0
+distance_remaining: 0.5060659050941467
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 526000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9352540880608629
+      y: -0.50066848943407
+      z: 0.009988340742139327
+    orientation:
+      x: 6.968949022722289e-05
+      y: 0.0012801872498941023
+      z: -0.01647313044127537
+      w: 0.9998634868007956
+navigation_time:
+  sec: 0
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 680849395
+number_of_recoveries: 0
+distance_remaining: 0.5060659050941467
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 526000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9352540880608629
+      y: -0.50066848943407
+      z: 0.009988340742139327
+    orientation:
+      x: 6.968949022722289e-05
+      y: 0.0012801872498941023
+      z: -0.01647313044127537
+      w: 0.9998634868007956
+navigation_time:
+  sec: 0
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 680849395
+number_of_recoveries: 0
+distance_remaining: 0.5060659050941467
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 526000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9352540880608629
+      y: -0.50066848943407
+      z: 0.009988340742139327
+    orientation:
+      x: 6.968949022722289e-05
+      y: 0.0012801872498941023
+      z: -0.01647313044127537
+      w: 0.9998634868007956
+navigation_time:
+  sec: 0
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 680849395
+number_of_recoveries: 0
+distance_remaining: 0.5060659050941467
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 560000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9275831009301456
+      y: -0.5009413711500499
+      z: 0.010059332947626233
+    orientation:
+      x: 8.416464384591723e-05
+      y: 0.0011951621632063784
+      z: -0.019136352196346018
+      w: 0.9998161653665807
+navigation_time:
+  sec: 0
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 546253943
+number_of_recoveries: 0
+distance_remaining: 0.5060659050941467
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 560000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9275831009301456
+      y: -0.5009413711500499
+      z: 0.010059332947626233
+    orientation:
+      x: 8.416464384591723e-05
+      y: 0.0011951621632063784
+      z: -0.019136352196346018
+      w: 0.9998161653665807
+navigation_time:
+  sec: 0
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 546253943
+number_of_recoveries: 0
+distance_remaining: 0.5060659050941467
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 560000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9275831009301456
+      y: -0.5009413711500499
+      z: 0.010059332947626233
+    orientation:
+      x: 8.416464384591723e-05
+      y: 0.0011951621632063784
+      z: -0.019136352196346018
+      w: 0.9998161653665807
+navigation_time:
+  sec: 0
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 546253943
+number_of_recoveries: 0
+distance_remaining: 0.5060659050941467
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 560000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9275831009301456
+      y: -0.5009413711500499
+      z: 0.010059332947626233
+    orientation:
+      x: 8.416464384591723e-05
+      y: 0.0011951621632063784
+      z: -0.019136352196346018
+      w: 0.9998161653665807
+navigation_time:
+  sec: 0
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 546253943
+number_of_recoveries: 0
+distance_remaining: 0.5060659050941467
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 594000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9191412628662214
+      y: -0.5012799950753029
+      z: 0.010112535308137818
+    orientation:
+      x: 9.559204425652057e-05
+      y: 0.001103932802159549
+      z: -0.02058520599861356
+      w: 0.9997874881636217
+navigation_time:
+  sec: 0
+  nanosec: 600000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 439216392
+number_of_recoveries: 0
+distance_remaining: 0.5060659050941467
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 594000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9191412628662214
+      y: -0.5012799950753029
+      z: 0.010112535308137818
+    orientation:
+      x: 9.559204425652057e-05
+      y: 0.001103932802159549
+      z: -0.02058520599861356
+      w: 0.9997874881636217
+navigation_time:
+  sec: 0
+  nanosec: 600000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 439216392
+number_of_recoveries: 0
+distance_remaining: 0.5060659050941467
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 594000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9191412628662214
+      y: -0.5012799950753029
+      z: 0.010112535308137818
+    orientation:
+      x: 9.559204425652057e-05
+      y: 0.001103932802159549
+      z: -0.02058520599861356
+      w: 0.9997874881636217
+navigation_time:
+  sec: 0
+  nanosec: 600000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 439216392
+number_of_recoveries: 0
+distance_remaining: 0.5060659050941467
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 628000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9103080015562799
+      y: -0.501650753425672
+      z: 0.010168704952256875
+    orientation:
+      x: 0.00010248253741176143
+      y: 0.001056316092695556
+      z: -0.02138957666296847
+      w: 0.9997706535520137
+navigation_time:
+  sec: 0
+  nanosec: 600000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 246629279
+number_of_recoveries: 0
+distance_remaining: 0.4810659885406494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 628000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9103080015562799
+      y: -0.501650753425672
+      z: 0.010168704952256875
+    orientation:
+      x: 0.00010248253741176143
+      y: 0.001056316092695556
+      z: -0.02138957666296847
+      w: 0.9997706535520137
+navigation_time:
+  sec: 0
+  nanosec: 600000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 246629279
+number_of_recoveries: 0
+distance_remaining: 0.4810659885406494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 628000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9103080015562799
+      y: -0.501650753425672
+      z: 0.010168704952256875
+    orientation:
+      x: 0.00010248253741176143
+      y: 0.001056316092695556
+      z: -0.02138957666296847
+      w: 0.9997706535520137
+navigation_time:
+  sec: 0
+  nanosec: 600000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 246629279
+number_of_recoveries: 0
+distance_remaining: 0.4810659885406494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 662000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9014725760430808
+      y: -0.5020373904771055
+      z: 0.010188076442901104
+    orientation:
+      x: 0.00010956835156003193
+      y: 0.0010667303161120759
+      z: -0.02233031623909185
+      w: 0.9997500722970072
+navigation_time:
+  sec: 0
+  nanosec: 600000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 184905572
+number_of_recoveries: 0
+distance_remaining: 0.4810659885406494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 662000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9014725760430808
+      y: -0.5020373904771055
+      z: 0.010188076442901104
+    orientation:
+      x: 0.00010956835156003193
+      y: 0.0010667303161120759
+      z: -0.02233031623909185
+      w: 0.9997500722970072
+navigation_time:
+  sec: 0
+  nanosec: 600000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 184905572
+number_of_recoveries: 0
+distance_remaining: 0.4810659885406494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 662000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9014725760430808
+      y: -0.5020373904771055
+      z: 0.010188076442901104
+    orientation:
+      x: 0.00010956835156003193
+      y: 0.0010667303161120759
+      z: -0.02233031623909185
+      w: 0.9997500722970072
+navigation_time:
+  sec: 0
+  nanosec: 600000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 184905572
+number_of_recoveries: 0
+distance_remaining: 0.4810659885406494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 662000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.9014725760430808
+      y: -0.5020373904771055
+      z: 0.010188076442901104
+    orientation:
+      x: 0.00010956835156003193
+      y: 0.0010667303161120759
+      z: -0.02233031623909185
+      w: 0.9997500722970072
+navigation_time:
+  sec: 0
+  nanosec: 600000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 184905572
+number_of_recoveries: 0
+distance_remaining: 0.4810659885406494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 696000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8926363040124965
+      y: -0.5024398506490203
+      z: 0.010198997950969865
+    orientation:
+      x: 0.00011471593707868991
+      y: 0.0011195279803248533
+      z: -0.0231958070406862
+      w: 0.9997303076495612
+navigation_time:
+  sec: 0
+  nanosec: 700000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 15854959
+number_of_recoveries: 0
+distance_remaining: 0.45606595277786255
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 696000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8926363040124965
+      y: -0.5024398506490203
+      z: 0.010198997950969865
+    orientation:
+      x: 0.00011471593707868991
+      y: 0.0011195279803248533
+      z: -0.0231958070406862
+      w: 0.9997303076495612
+navigation_time:
+  sec: 0
+  nanosec: 700000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 15854959
+number_of_recoveries: 0
+distance_remaining: 0.45606595277786255
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 696000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8926363040124965
+      y: -0.5024398506490203
+      z: 0.010198997950969865
+    orientation:
+      x: 0.00011471593707868991
+      y: 0.0011195279803248533
+      z: -0.0231958070406862
+      w: 0.9997303076495612
+navigation_time:
+  sec: 0
+  nanosec: 700000000
+estimated_time_remaining:
+  sec: 2
+  nanosec: 15854959
+number_of_recoveries: 0
+distance_remaining: 0.45606595277786255
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 730000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8842638973978723
+      y: -0.5028360071874307
+      z: 0.01021726397041654
+    orientation:
+      x: 0.00011983735245078531
+      y: 0.0012086601654367445
+      z: -0.02410291673199212
+      w: 0.9997087446774807
+navigation_time:
+  sec: 0
+  nanosec: 700000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 976213569
+number_of_recoveries: 0
+distance_remaining: 0.45606595277786255
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 730000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8842638973978723
+      y: -0.5028360071874307
+      z: 0.01021726397041654
+    orientation:
+      x: 0.00011983735245078531
+      y: 0.0012086601654367445
+      z: -0.02410291673199212
+      w: 0.9997087446774807
+navigation_time:
+  sec: 0
+  nanosec: 700000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 976213569
+number_of_recoveries: 0
+distance_remaining: 0.45606595277786255
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 730000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8842638973978723
+      y: -0.5028360071874307
+      z: 0.01021726397041654
+    orientation:
+      x: 0.00011983735245078531
+      y: 0.0012086601654367445
+      z: -0.02410291673199212
+      w: 0.9997087446774807
+navigation_time:
+  sec: 0
+  nanosec: 700000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 976213569
+number_of_recoveries: 0
+distance_remaining: 0.45606595277786255
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 730000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8842638973978723
+      y: -0.5028360071874307
+      z: 0.01021726397041654
+    orientation:
+      x: 0.00011983735245078531
+      y: 0.0012086601654367445
+      z: -0.02410291673199212
+      w: 0.9997087446774807
+navigation_time:
+  sec: 0
+  nanosec: 700000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 976213569
+number_of_recoveries: 0
+distance_remaining: 0.45606595277786255
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 764000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8758963274435123
+      y: -0.5032420164296422
+      z: 0.010235490398030105
+    orientation:
+      x: 0.0001154490054836939
+      y: 0.0012760632521725932
+      z: -0.02415086505193467
+      w: 0.9997075042487912
+navigation_time:
+  sec: 0
+  nanosec: 700000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 925741504
+number_of_recoveries: 0
+distance_remaining: 0.45606595277786255
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 764000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8758963274435123
+      y: -0.5032420164296422
+      z: 0.010235490398030105
+    orientation:
+      x: 0.0001154490054836939
+      y: 0.0012760632521725932
+      z: -0.02415086505193467
+      w: 0.9997075042487912
+navigation_time:
+  sec: 0
+  nanosec: 700000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 925741504
+number_of_recoveries: 0
+distance_remaining: 0.45606595277786255
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 764000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8758963274435123
+      y: -0.5032420164296422
+      z: 0.010235490398030105
+    orientation:
+      x: 0.0001154490054836939
+      y: 0.0012760632521725932
+      z: -0.02415086505193467
+      w: 0.9997075042487912
+navigation_time:
+  sec: 0
+  nanosec: 700000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 925741504
+number_of_recoveries: 0
+distance_remaining: 0.45606595277786255
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 798000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.867530309273848
+      y: -0.503644901843238
+      z: 0.010255830935971719
+    orientation:
+      x: 0.00011465121900417037
+      y: 0.0013041009500884184
+      z: -0.024075701225221447
+      w: 0.9997092811344327
+navigation_time:
+  sec: 0
+  nanosec: 800000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 774836369
+number_of_recoveries: 0
+distance_remaining: 0.43106600642204285
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 798000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.867530309273848
+      y: -0.503644901843238
+      z: 0.010255830935971719
+    orientation:
+      x: 0.00011465121900417037
+      y: 0.0013041009500884184
+      z: -0.024075701225221447
+      w: 0.9997092811344327
+navigation_time:
+  sec: 0
+  nanosec: 800000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 774836369
+number_of_recoveries: 0
+distance_remaining: 0.43106600642204285
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 798000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.867530309273848
+      y: -0.503644901843238
+      z: 0.010255830935971719
+    orientation:
+      x: 0.00011465121900417037
+      y: 0.0013041009500884184
+      z: -0.024075701225221447
+      w: 0.9997092811344327
+navigation_time:
+  sec: 0
+  nanosec: 800000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 774836369
+number_of_recoveries: 0
+distance_remaining: 0.43106600642204285
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 798000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.867530309273848
+      y: -0.503644901843238
+      z: 0.010255830935971719
+    orientation:
+      x: 0.00011465121900417037
+      y: 0.0013041009500884184
+      z: -0.024075701225221447
+      w: 0.9997092811344327
+navigation_time:
+  sec: 0
+  nanosec: 800000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 774836369
+number_of_recoveries: 0
+distance_remaining: 0.43106600642204285
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 832000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8596264940644271
+      y: -0.5040314270331168
+      z: 0.010266224699623162
+    orientation:
+      x: 0.00012456263023015446
+      y: 0.0013097122478014245
+      z: -0.02497745640886077
+      w: 0.9996871489667768
+navigation_time:
+  sec: 0
+  nanosec: 800000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 742240497
+number_of_recoveries: 0
+distance_remaining: 0.43106600642204285
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 832000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8596264940644271
+      y: -0.5040314270331168
+      z: 0.010266224699623162
+    orientation:
+      x: 0.00012456263023015446
+      y: 0.0013097122478014245
+      z: -0.02497745640886077
+      w: 0.9996871489667768
+navigation_time:
+  sec: 0
+  nanosec: 800000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 742240497
+number_of_recoveries: 0
+distance_remaining: 0.43106600642204285
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 832000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8596264940644271
+      y: -0.5040314270331168
+      z: 0.010266224699623162
+    orientation:
+      x: 0.00012456263023015446
+      y: 0.0013097122478014245
+      z: -0.02497745640886077
+      w: 0.9996871489667768
+navigation_time:
+  sec: 0
+  nanosec: 800000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 742240497
+number_of_recoveries: 0
+distance_remaining: 0.43106600642204285
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 866000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8517282986031327
+      y: -0.504429966803653
+      z: 0.010312265511086542
+    orientation:
+      x: 0.00012673170671018342
+      y: 0.0012803255504542962
+      z: -0.02506934411534052
+      w: 0.9996848866973962
+navigation_time:
+  sec: 0
+  nanosec: 800000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 736996251
+number_of_recoveries: 0
+distance_remaining: 0.43106600642204285
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 866000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8517282986031327
+      y: -0.504429966803653
+      z: 0.010312265511086542
+    orientation:
+      x: 0.00012673170671018342
+      y: 0.0012803255504542962
+      z: -0.02506934411534052
+      w: 0.9996848866973962
+navigation_time:
+  sec: 0
+  nanosec: 800000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 736996251
+number_of_recoveries: 0
+distance_remaining: 0.43106600642204285
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 866000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8517282986031327
+      y: -0.504429966803653
+      z: 0.010312265511086542
+    orientation:
+      x: 0.00012673170671018342
+      y: 0.0012803255504542962
+      z: -0.02506934411534052
+      w: 0.9996848866973962
+navigation_time:
+  sec: 0
+  nanosec: 800000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 736996251
+number_of_recoveries: 0
+distance_remaining: 0.43106600642204285
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 900000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8442917090816657
+      y: -0.5048055713679587
+      z: 0.010362236258457067
+    orientation:
+      x: 0.00013123954826713632
+      y: 0.001249019701613743
+      z: -0.02579837500237689
+      w: 0.99966637763466
+navigation_time:
+  sec: 0
+  nanosec: 900000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 658124639
+number_of_recoveries: 0
+distance_remaining: 0.4060659408569336
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 900000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8442917090816657
+      y: -0.5048055713679587
+      z: 0.010362236258457067
+    orientation:
+      x: 0.00013123954826713632
+      y: 0.001249019701613743
+      z: -0.02579837500237689
+      w: 0.99966637763466
+navigation_time:
+  sec: 0
+  nanosec: 900000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 658124639
+number_of_recoveries: 0
+distance_remaining: 0.4060659408569336
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 900000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8442917090816657
+      y: -0.5048055713679587
+      z: 0.010362236258457067
+    orientation:
+      x: 0.00013123954826713632
+      y: 0.001249019701613743
+      z: -0.02579837500237689
+      w: 0.99966637763466
+navigation_time:
+  sec: 0
+  nanosec: 900000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 658124639
+number_of_recoveries: 0
+distance_remaining: 0.4060659408569336
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 900000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8442917090816657
+      y: -0.5048055713679587
+      z: 0.010362236258457067
+    orientation:
+      x: 0.00013123954826713632
+      y: 0.001249019701613743
+      z: -0.02579837500237689
+      w: 0.99966637763466
+navigation_time:
+  sec: 0
+  nanosec: 900000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 658124639
+number_of_recoveries: 0
+distance_remaining: 0.4060659408569336
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 934000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8368590748894087
+      y: -0.5051942385347481
+      z: 0.010406814285380135
+    orientation:
+      x: 0.00013100455635599117
+      y: 0.0012093733030082295
+      z: -0.02601631672737538
+      w: 0.9996607782232738
+navigation_time:
+  sec: 0
+  nanosec: 900000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 689719347
+number_of_recoveries: 0
+distance_remaining: 0.4060659408569336
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 934000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8368590748894087
+      y: -0.5051942385347481
+      z: 0.010406814285380135
+    orientation:
+      x: 0.00013100455635599117
+      y: 0.0012093733030082295
+      z: -0.02601631672737538
+      w: 0.9996607782232738
+navigation_time:
+  sec: 0
+  nanosec: 900000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 689719347
+number_of_recoveries: 0
+distance_remaining: 0.4060659408569336
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 934000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8368590748894087
+      y: -0.5051942385347481
+      z: 0.010406814285380135
+    orientation:
+      x: 0.00013100455635599117
+      y: 0.0012093733030082295
+      z: -0.02601631672737538
+      w: 0.9996607782232738
+navigation_time:
+  sec: 0
+  nanosec: 900000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 689719347
+number_of_recoveries: 0
+distance_remaining: 0.4060659408569336
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 968000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8294264800740037
+      y: -0.5055785648416873
+      z: 0.010444814234891684
+    orientation:
+      x: 0.00012618927731814996
+      y: 0.001178274908970201
+      z: -0.025823413707000968
+      w: 0.9996658176856015
+navigation_time:
+  sec: 0
+  nanosec: 900000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 722484167
+number_of_recoveries: 0
+distance_remaining: 0.4060659408569336
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 968000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8294264800740037
+      y: -0.5055785648416873
+      z: 0.010444814234891684
+    orientation:
+      x: 0.00012618927731814996
+      y: 0.001178274908970201
+      z: -0.025823413707000968
+      w: 0.9996658176856015
+navigation_time:
+  sec: 0
+  nanosec: 900000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 722484167
+number_of_recoveries: 0
+distance_remaining: 0.4060659408569336
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 968000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8294264800740037
+      y: -0.5055785648416873
+      z: 0.010444814234891684
+    orientation:
+      x: 0.00012618927731814996
+      y: 0.001178274908970201
+      z: -0.025823413707000968
+      w: 0.9996658176856015
+navigation_time:
+  sec: 0
+  nanosec: 900000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 722484167
+number_of_recoveries: 0
+distance_remaining: 0.4060659408569336
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 62
+      nanosec: 968000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8294264800740037
+      y: -0.5055785648416873
+      z: 0.010444814234891684
+    orientation:
+      x: 0.00012618927731814996
+      y: 0.001178274908970201
+      z: -0.025823413707000968
+      w: 0.9996658176856015
+navigation_time:
+  sec: 0
+  nanosec: 900000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 722484167
+number_of_recoveries: 0
+distance_remaining: 0.4060659408569336
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 2000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8224534311439538
+      y: -0.5059444493065799
+      z: 0.010468704403718306
+    orientation:
+      x: 0.0001277532020055536
+      y: 0.0011783467584319746
+      z: -0.026801498984676164
+      w: 0.9996400726412535
+navigation_time:
+  sec: 1
+  nanosec: 0
+estimated_time_remaining:
+  sec: 1
+  nanosec: 768107645
+number_of_recoveries: 0
+distance_remaining: 0.4060659408569336
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 2000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8224534311439538
+      y: -0.5059444493065799
+      z: 0.010468704403718306
+    orientation:
+      x: 0.0001277532020055536
+      y: 0.0011783467584319746
+      z: -0.026801498984676164
+      w: 0.9996400726412535
+navigation_time:
+  sec: 1
+  nanosec: 0
+estimated_time_remaining:
+  sec: 1
+  nanosec: 768107645
+number_of_recoveries: 0
+distance_remaining: 0.4060659408569336
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 2000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8224534311439538
+      y: -0.5059444493065799
+      z: 0.010468704403718306
+    orientation:
+      x: 0.0001277532020055536
+      y: 0.0011783467584319746
+      z: -0.026801498984676164
+      w: 0.9996400726412535
+navigation_time:
+  sec: 1
+  nanosec: 0
+estimated_time_remaining:
+  sec: 1
+  nanosec: 768107645
+number_of_recoveries: 0
+distance_remaining: 0.4060659408569336
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 36000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8154843701031713
+      y: -0.5063208262597056
+      z: 0.010491801302896625
+    orientation:
+      x: 0.00012428492678383195
+      y: 0.0011886803492179912
+      z: -0.026856369042238024
+      w: 0.9996385882078339
+navigation_time:
+  sec: 1
+  nanosec: 0
+estimated_time_remaining:
+  sec: 1
+  nanosec: 693007046
+number_of_recoveries: 0
+distance_remaining: 0.3810659348964691
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 36000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8154843701031713
+      y: -0.5063208262597056
+      z: 0.010491801302896625
+    orientation:
+      x: 0.00012428492678383195
+      y: 0.0011886803492179912
+      z: -0.026856369042238024
+      w: 0.9996385882078339
+navigation_time:
+  sec: 1
+  nanosec: 0
+estimated_time_remaining:
+  sec: 1
+  nanosec: 693007046
+number_of_recoveries: 0
+distance_remaining: 0.3810659348964691
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 36000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8154843701031713
+      y: -0.5063208262597056
+      z: 0.010491801302896625
+    orientation:
+      x: 0.00012428492678383195
+      y: 0.0011886803492179912
+      z: -0.026856369042238024
+      w: 0.9996385882078339
+navigation_time:
+  sec: 1
+  nanosec: 0
+estimated_time_remaining:
+  sec: 1
+  nanosec: 693007046
+number_of_recoveries: 0
+distance_remaining: 0.3810659348964691
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 36000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8154843701031713
+      y: -0.5063208262597056
+      z: 0.010491801302896625
+    orientation:
+      x: 0.00012428492678383195
+      y: 0.0011886803492179912
+      z: -0.026856369042238024
+      w: 0.9996385882078339
+navigation_time:
+  sec: 1
+  nanosec: 0
+estimated_time_remaining:
+  sec: 1
+  nanosec: 693007046
+number_of_recoveries: 0
+distance_remaining: 0.3810659348964691
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 70000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8085150697051522
+      y: -0.5066940161410064
+      z: 0.010510826347358254
+    orientation:
+      x: 0.00012315937576322622
+      y: 0.0012017181105756047
+      z: -0.0267594078377585
+      w: 0.9996411730203612
+navigation_time:
+  sec: 1
+  nanosec: 0
+estimated_time_remaining:
+  sec: 1
+  nanosec: 727988577
+number_of_recoveries: 0
+distance_remaining: 0.3810659348964691
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 70000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8085150697051522
+      y: -0.5066940161410064
+      z: 0.010510826347358254
+    orientation:
+      x: 0.00012315937576322622
+      y: 0.0012017181105756047
+      z: -0.0267594078377585
+      w: 0.9996411730203612
+navigation_time:
+  sec: 1
+  nanosec: 0
+estimated_time_remaining:
+  sec: 1
+  nanosec: 727988577
+number_of_recoveries: 0
+distance_remaining: 0.3810659348964691
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 70000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8085150697051522
+      y: -0.5066940161410064
+      z: 0.010510826347358254
+    orientation:
+      x: 0.00012315937576322622
+      y: 0.0012017181105756047
+      z: -0.0267594078377585
+      w: 0.9996411730203612
+navigation_time:
+  sec: 1
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 727988577
+number_of_recoveries: 0
+distance_remaining: 0.3810659348964691
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 104000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8020062825113563
+      y: -0.5070476285057983
+      z: 0.010511370568724856
+    orientation:
+      x: 0.0001322051436430923
+      y: 0.0012265123463182349
+      z: -0.027686533599510267
+      w: 0.9996158932542578
+navigation_time:
+  sec: 1
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 776844521
+number_of_recoveries: 0
+distance_remaining: 0.3810659348964691
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 104000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8020062825113563
+      y: -0.5070476285057983
+      z: 0.010511370568724856
+    orientation:
+      x: 0.0001322051436430923
+      y: 0.0012265123463182349
+      z: -0.027686533599510267
+      w: 0.9996158932542578
+navigation_time:
+  sec: 1
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 706114243
+number_of_recoveries: 0
+distance_remaining: 0.36589697003364563
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 104000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.8020062825113563
+      y: -0.5070476285057983
+      z: 0.010511370568724856
+    orientation:
+      x: 0.0001322051436430923
+      y: 0.0012265123463182349
+      z: -0.027686533599510267
+      w: 0.9996158932542578
+navigation_time:
+  sec: 1
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 706114243
+number_of_recoveries: 0
+distance_remaining: 0.36589697003364563
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 138000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.795502201905985
+      y: -0.5074108265211106
+      z: 0.010526723972288158
+    orientation:
+      x: 0.00013485365877298873
+      y: 0.0012414108609722422
+      z: -0.027767610768295797
+      w: 0.9996136256103082
+navigation_time:
+  sec: 1
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 743312059
+number_of_recoveries: 0
+distance_remaining: 0.36589697003364563
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 138000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.795502201905985
+      y: -0.5074108265211106
+      z: 0.010526723972288158
+    orientation:
+      x: 0.00013485365877298873
+      y: 0.0012414108609722422
+      z: -0.027767610768295797
+      w: 0.9996136256103082
+navigation_time:
+  sec: 1
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 743312059
+number_of_recoveries: 0
+distance_remaining: 0.36589697003364563
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 138000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.795502201905985
+      y: -0.5074108265211106
+      z: 0.010526723972288158
+    orientation:
+      x: 0.00013485365877298873
+      y: 0.0012414108609722422
+      z: -0.027767610768295797
+      w: 0.9996136256103082
+navigation_time:
+  sec: 1
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 743312059
+number_of_recoveries: 0
+distance_remaining: 0.36589697003364563
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 138000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.795502201905985
+      y: -0.5074108265211106
+      z: 0.010526723972288158
+    orientation:
+      x: 0.00013485365877298873
+      y: 0.0012414108609722422
+      z: -0.027767610768295797
+      w: 0.9996136256103082
+navigation_time:
+  sec: 1
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 743312059
+number_of_recoveries: 0
+distance_remaining: 0.36589697003364563
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 172000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7889988039330185
+      y: -0.5077709593881047
+      z: 0.010556684746619457
+    orientation:
+      x: 0.00013719535369217394
+      y: 0.001239903761504688
+      z: -0.027658171090508707
+      w: 0.9996166612197025
+navigation_time:
+  sec: 1
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 781965726
+number_of_recoveries: 0
+distance_remaining: 0.36589697003364563
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 172000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7889988039330185
+      y: -0.5077709593881047
+      z: 0.010556684746619457
+    orientation:
+      x: 0.00013719535369217394
+      y: 0.001239903761504688
+      z: -0.027658171090508707
+      w: 0.9996166612197025
+navigation_time:
+  sec: 1
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 781965726
+number_of_recoveries: 0
+distance_remaining: 0.36589697003364563
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 172000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7889988039330185
+      y: -0.5077709593881047
+      z: 0.010556684746619457
+    orientation:
+      x: 0.00013719535369217394
+      y: 0.001239903761504688
+      z: -0.027658171090508707
+      w: 0.9996166612197025
+navigation_time:
+  sec: 1
+  nanosec: 100000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 781965726
+number_of_recoveries: 0
+distance_remaining: 0.36589697003364563
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 206000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7829562417024993
+      y: -0.5081102426750346
+      z: 0.010590974285356686
+    orientation:
+      x: 0.00014768793509049283
+      y: 0.0012443026773099168
+      z: -0.02859250073233394
+      w: 0.9995903655002845
+navigation_time:
+  sec: 1
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 822460050
+number_of_recoveries: 0
+distance_remaining: 0.36589697003364563
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 206000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7829562417024993
+      y: -0.5081102426750346
+      z: 0.010590974285356686
+    orientation:
+      x: 0.00014768793509049283
+      y: 0.0012443026773099168
+      z: -0.02859250073233394
+      w: 0.9995903655002845
+navigation_time:
+  sec: 1
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 822460050
+number_of_recoveries: 0
+distance_remaining: 0.36589697003364563
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 206000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7829562417024993
+      y: -0.5081102426750346
+      z: 0.010590974285356686
+    orientation:
+      x: 0.00014768793509049283
+      y: 0.0012443026773099168
+      z: -0.02859250073233394
+      w: 0.9995903655002845
+navigation_time:
+  sec: 1
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 822460050
+number_of_recoveries: 0
+distance_remaining: 0.36589697003364563
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 206000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7829562417024993
+      y: -0.5081102426750346
+      z: 0.010590974285356686
+    orientation:
+      x: 0.00014768793509049283
+      y: 0.0012443026773099168
+      z: -0.02859250073233394
+      w: 0.9995903655002845
+navigation_time:
+  sec: 1
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 822460050
+number_of_recoveries: 0
+distance_remaining: 0.36589697003364563
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 240000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7769183218375204
+      y: -0.5084583411663336
+      z: 0.010622911622636852
+    orientation:
+      x: 0.00014455487550503967
+      y: 0.0012340383005415316
+      z: -0.028671416281100662
+      w: 0.9995881182476094
+navigation_time:
+  sec: 1
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 687285941
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 240000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7769183218375204
+      y: -0.5084583411663336
+      z: 0.010622911622636852
+    orientation:
+      x: 0.00014455487550503967
+      y: 0.0012340383005415316
+      z: -0.028671416281100662
+      w: 0.9995881182476094
+navigation_time:
+  sec: 1
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 687285941
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 240000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7769183218375204
+      y: -0.5084583411663336
+      z: 0.010622911622636852
+    orientation:
+      x: 0.00014455487550503967
+      y: 0.0012340383005415316
+      z: -0.028671416281100662
+      w: 0.9995881182476094
+navigation_time:
+  sec: 1
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 687285941
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 274000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7708806725465032
+      y: -0.5088032158324559
+      z: 0.010659794796818752
+    orientation:
+      x: 0.00013597459751717045
+      y: 0.001217740830146228
+      z: -0.028562753979680035
+      w: 0.9995912503134847
+navigation_time:
+  sec: 1
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 727441795
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 274000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7708806725465032
+      y: -0.5088032158324559
+      z: 0.010659794796818752
+    orientation:
+      x: 0.00013597459751717045
+      y: 0.001217740830146228
+      z: -0.028562753979680035
+      w: 0.9995912503134847
+navigation_time:
+  sec: 1
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 727441795
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 274000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7708806725465032
+      y: -0.5088032158324559
+      z: 0.010659794796818752
+    orientation:
+      x: 0.00013597459751717045
+      y: 0.001217740830146228
+      z: -0.028562753979680035
+      w: 0.9995912503134847
+navigation_time:
+  sec: 1
+  nanosec: 200000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 727441795
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 274000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7708806725465032
+      y: -0.5088032158324559
+      z: 0.010659794796818752
+    orientation:
+      x: 0.00013597459751717045
+      y: 0.001217740830146228
+      z: -0.028562753979680035
+      w: 0.9995912503134847
+navigation_time:
+  sec: 1
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 727441795
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 308000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7653002054718863
+      y: -0.5091297859693921
+      z: 0.010663327780493852
+    orientation:
+      x: 0.0001436060408254154
+      y: 0.0012144057514387073
+      z: -0.030336608247796906
+      w: 0.9995389911334103
+navigation_time:
+  sec: 1
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 769365251
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 308000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7653002054718863
+      y: -0.5091297859693921
+      z: 0.010663327780493852
+    orientation:
+      x: 0.0001436060408254154
+      y: 0.0012144057514387073
+      z: -0.030336608247796906
+      w: 0.9995389911334103
+navigation_time:
+  sec: 1
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 769365251
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 308000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7653002054718863
+      y: -0.5091297859693921
+      z: 0.010663327780493852
+    orientation:
+      x: 0.0001436060408254154
+      y: 0.0012144057514387073
+      z: -0.030336608247796906
+      w: 0.9995389911334103
+navigation_time:
+  sec: 1
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 769365251
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 342000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7597243886894223
+      y: -0.5094764386936058
+      z: 0.010671632079339303
+    orientation:
+      x: 0.0001481645955375033
+      y: 0.0012125420555730182
+      z: -0.03138370807290981
+      w: 0.9995066636379223
+navigation_time:
+  sec: 1
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 813495489
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 342000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7597243886894223
+      y: -0.5094764386936058
+      z: 0.010671632079339303
+    orientation:
+      x: 0.0001481645955375033
+      y: 0.0012125420555730182
+      z: -0.03138370807290981
+      w: 0.9995066636379223
+navigation_time:
+  sec: 1
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 813495489
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 342000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7597243886894223
+      y: -0.5094764386936058
+      z: 0.010671632079339303
+    orientation:
+      x: 0.0001481645955375033
+      y: 0.0012125420555730182
+      z: -0.03138370807290981
+      w: 0.9995066636379223
+navigation_time:
+  sec: 1
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 813495489
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 376000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7541496232413183
+      y: -0.5098299563782808
+      z: 0.010698374047501747
+    orientation:
+      x: 0.00015456093966219247
+      y: 0.00120884220157535
+      z: -0.032105981752301
+      w: 0.9994837271047331
+navigation_time:
+  sec: 1
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 859893523
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 376000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7541496232413183
+      y: -0.5098299563782808
+      z: 0.010698374047501747
+    orientation:
+      x: 0.00015456093966219247
+      y: 0.00120884220157535
+      z: -0.032105981752301
+      w: 0.9994837271047331
+navigation_time:
+  sec: 1
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 859893523
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 376000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7541496232413183
+      y: -0.5098299563782808
+      z: 0.010698374047501747
+    orientation:
+      x: 0.00015456093966219247
+      y: 0.00120884220157535
+      z: -0.032105981752301
+      w: 0.9994837271047331
+navigation_time:
+  sec: 1
+  nanosec: 300000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 859893523
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 376000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7541496232413183
+      y: -0.5098299563782808
+      z: 0.010698374047501747
+    orientation:
+      x: 0.00015456093966219247
+      y: 0.00120884220157535
+      z: -0.032105981752301
+      w: 0.9994837271047331
+navigation_time:
+  sec: 1
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 859893523
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 410000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7485781980900048
+      y: -0.5101911634559075
+      z: 0.010727455756728755
+    orientation:
+      x: 0.00015732174611057622
+      y: 0.0012032850864709438
+      z: -0.03228152578327618
+      w: 0.9994780790232333
+navigation_time:
+  sec: 1
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 892524783
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 410000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7485781980900048
+      y: -0.5101911634559075
+      z: 0.010727455756728755
+    orientation:
+      x: 0.00015732174611057622
+      y: 0.0012032850864709438
+      z: -0.03228152578327618
+      w: 0.9994780790232333
+navigation_time:
+  sec: 1
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 892524783
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 410000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7485781980900048
+      y: -0.5101911634559075
+      z: 0.010727455756728755
+    orientation:
+      x: 0.00015732174611057622
+      y: 0.0012032850864709438
+      z: -0.03228152578327618
+      w: 0.9994780790232333
+navigation_time:
+  sec: 1
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 892524783
+number_of_recoveries: 0
+distance_remaining: 0.33106598258018494
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 444000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7430070852707666
+      y: -0.5105499623110531
+      z: 0.010745089834290665
+    orientation:
+      x: 0.00015936519570049977
+      y: 0.0011983171451474218
+      z: -0.03212870883925066
+      w: 0.9994830087135432
+navigation_time:
+  sec: 1
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 780524677
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 444000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7430070852707666
+      y: -0.5105499623110531
+      z: 0.010745089834290665
+    orientation:
+      x: 0.00015936519570049977
+      y: 0.0011983171451474218
+      z: -0.03212870883925066
+      w: 0.9994830087135432
+navigation_time:
+  sec: 1
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 780524677
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 444000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7430070852707666
+      y: -0.5105499623110531
+      z: 0.010745089834290665
+    orientation:
+      x: 0.00015936519570049977
+      y: 0.0011983171451474218
+      z: -0.03212870883925066
+      w: 0.9994830087135432
+navigation_time:
+  sec: 1
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 780524677
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 444000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7430070852707666
+      y: -0.5105499623110531
+      z: 0.010745089834290665
+    orientation:
+      x: 0.00015936519570049977
+      y: 0.0011983171451474218
+      z: -0.03212870883925066
+      w: 0.9994830087135432
+navigation_time:
+  sec: 1
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 780524677
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 478000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7378927947050504
+      y: -0.5108859707120588
+      z: 0.010761409728667255
+    orientation:
+      x: 0.00017414543059683183
+      y: 0.0012113285695783873
+      z: -0.033923977109339525
+      w: 0.9994236669869042
+navigation_time:
+  sec: 1
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 828773119
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 478000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7378927947050504
+      y: -0.5108859707120588
+      z: 0.010761409728667255
+    orientation:
+      x: 0.00017414543059683183
+      y: 0.0012113285695783873
+      z: -0.033923977109339525
+      w: 0.9994236669869042
+navigation_time:
+  sec: 1
+  nanosec: 400000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 828773119
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 478000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.7378927947050504
+      y: -0.5108859707120588
+      z: 0.010761409728667255
+    orientation:
+      x: 0.00017414543059683183
+      y: 0.0012113285695783873
+      z: -0.033923977109339525
+      w: 0.9994236669869042
+navigation_time:
+  sec: 1
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 828773119
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 512000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.732786417783062
+      y: -0.5112375089111548
+      z: 0.01079322129277629
+    orientation:
+      x: 0.0001729854494473067
+      y: 0.0012237155578011228
+      z: -0.034120609217534965
+      w: 0.999416958342659
+navigation_time:
+  sec: 1
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 862853843
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 512000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.732786417783062
+      y: -0.5112375089111548
+      z: 0.01079322129277629
+    orientation:
+      x: 0.0001729854494473067
+      y: 0.0012237155578011228
+      z: -0.034120609217534965
+      w: 0.999416958342659
+navigation_time:
+  sec: 1
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 862853843
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 512000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.732786417783062
+      y: -0.5112375089111548
+      z: 0.01079322129277629
+    orientation:
+      x: 0.0001729854494473067
+      y: 0.0012237155578011228
+      z: -0.034120609217534965
+      w: 0.999416958342659
+navigation_time:
+  sec: 1
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 862853843
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 546000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.727680615390472
+      y: -0.5115836144781329
+      z: 0.01081374655819427
+    orientation:
+      x: 0.00016573239302912523
+      y: 0.0012255819350310325
+      z: -0.03387589044278713
+      w: 0.999425282113877
+navigation_time:
+  sec: 1
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 897861453
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 546000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.727680615390472
+      y: -0.5115836144781329
+      z: 0.01081374655819427
+    orientation:
+      x: 0.00016573239302912523
+      y: 0.0012255819350310325
+      z: -0.03387589044278713
+      w: 0.999425282113877
+navigation_time:
+  sec: 1
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 897861453
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 546000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.727680615390472
+      y: -0.5115836144781329
+      z: 0.01081374655819427
+    orientation:
+      x: 0.00016573239302912523
+      y: 0.0012255819350310325
+      z: -0.03387589044278713
+      w: 0.999425282113877
+navigation_time:
+  sec: 1
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 897861453
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 546000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.727680615390472
+      y: -0.5115836144781329
+      z: 0.01081374655819427
+    orientation:
+      x: 0.00016573239302912523
+      y: 0.0012255819350310325
+      z: -0.03387589044278713
+      w: 0.999425282113877
+navigation_time:
+  sec: 1
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 897861453
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 580000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.72257445249121
+      y: -0.5119314857949344
+      z: 0.010830228557871508
+    orientation:
+      x: 0.00016356415941845302
+      y: 0.0012203976764127453
+      z: -0.03405856086779021
+      w: 0.9994190804201668
+navigation_time:
+  sec: 1
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 934360008
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 580000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.72257445249121
+      y: -0.5119314857949344
+      z: 0.010830228557871508
+    orientation:
+      x: 0.00016356415941845302
+      y: 0.0012203976764127453
+      z: -0.03405856086779021
+      w: 0.9994190804201668
+navigation_time:
+  sec: 1
+  nanosec: 500000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 934360008
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 580000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.72257445249121
+      y: -0.5119314857949344
+      z: 0.010830228557871508
+    orientation:
+      x: 0.00016356415941845302
+      y: 0.0012203976764127453
+      z: -0.03405856086779021
+      w: 0.9994190804201668
+navigation_time:
+  sec: 1
+  nanosec: 600000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 934360008
+number_of_recoveries: 0
+distance_remaining: 0.30606597661972046
+
+Feedback:
+    current_pose:
+  header:
+    stamp:
+      sec: 63
+      nanosec: 614000000
+    frame_id: map
+  pose:
+    position:
+      x: -1.717468947949855
+      y: -0.5122791582541415
+      z: 0.010835458725468317
+    orientation:
+      x: 0.00016078281453541218
+      y: 0.0012118177260077713
+      z: -0.03394372204259263
+      w: 0.9994229982247659
+navigation_time:
+  sec: 1
+  nanosec: 600000000
+estimated_time_remaining:
+  sec: 1
+  nanosec: 793967824
+number_of_recoveries: 0
+distance_remaining: 0.2810659408569336
+
+Result:
+    result: {}
+
+Goal finished with status: SUCCEEDED

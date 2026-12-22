@@ -1,0 +1,6 @@
+yolov8n
+average rate: 23.051
+	min: 0.035s max: 0.055s std dev: 0.00342s window: 189
+yolov8s
+average rate: 9.942
+	min: 0.092s max: 0.110s std dev: 0.00403s window: 84

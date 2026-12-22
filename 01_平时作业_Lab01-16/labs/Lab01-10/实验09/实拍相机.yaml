@@ -1,0 +1,49 @@
+width: 1920
+height: 1440
+opencv: 4.5.4
+inner_corners:
+- 9
+- 6
+square_m: null
+distortion_model: plumb_bob
+K:
+- - 2109.697975618924
+  - 0.0
+  - 932.4933319002395
+- - 0.0
+  - 2109.3245388276146
+  - 657.3489990074352
+- - 0.0
+  - 0.0
+  - 1.0
+D:
+- 0.10893599555524497
+- 0.10691086692596002
+- -0.0056099053156634625
+- -0.0054091594461327976
+- -1.0195146343424055
+rms_px: 1.49751471124017
+images:
+- photos/01.png
+- photos/02.png
+- photos/03.png
+- photos/04.png
+- photos/05.png
+- photos/06.png
+- photos/07.png
+- photos/08.png
+- photos/09.png
+- photos/10.png
+- photos/11.png
+per_view_rms_px:
+  photos/01.png: 0.8804298199350669
+  photos/02.png: 1.1503604290127725
+  photos/03.png: 2.038890512320131
+  photos/04.png: 1.4065255479014944
+  photos/05.png: 1.396288349501515
+  photos/06.png: 2.96694338157016
+  photos/07.png: 0.3587960761575402
+  photos/08.png: 1.0808106301774063
+  photos/09.png: 1.8683812401640276
+  photos/10.png: 0.8901126040001572
+  photos/11.png: 0.3189187674247637

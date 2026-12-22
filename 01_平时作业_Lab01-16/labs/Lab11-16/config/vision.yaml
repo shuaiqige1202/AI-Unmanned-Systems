@@ -1,0 +1,9 @@
+# OpenCV HSV 紫色区间（H 的取值为 0–179）。
+hsv_low: [137, 90, 60]
+hsv_high: [165, 255, 255]
+# 轮廓面积阈值与跟踪器外接框面积阈值，单位为像素²。
+contour_area: 30
+min_area: 1800
+# 最近邻关联距离（像素）和允许的连续漏检帧数。
+max_distance: 85
+max_misses: 5

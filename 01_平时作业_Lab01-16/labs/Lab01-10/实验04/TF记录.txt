@@ -1,0 +1,8 @@
+[INFO] [1796110118.817721002] [tf_watcher]: my_sensor in odom: x=-1.80 y=-0.50 z=0.16
+[INFO] [1796110119.804399003] [tf_watcher]: my_sensor in odom: x=-1.64 y=-0.52 z=0.16
+[INFO] [1796110120.804514848] [tf_watcher]: my_sensor in odom: x=-1.53 y=-0.53 z=0.16
+[INFO] [1796110121.804428743] [tf_watcher]: my_sensor in odom: x=-1.52 y=-0.54 z=0.16
+[INFO] [1796110122.804629504] [tf_watcher]: my_sensor in odom: x=-1.53 y=-0.46 z=0.16
+[INFO] [1796110123.805322727] [tf_watcher]: my_sensor in odom: x=-1.56 y=-0.23 z=0.16
+[INFO] [1796110124.804226270] [tf_watcher]: my_sensor in odom: x=-1.64 y=0.04 z=0.16
+[INFO] [1796110125.804647955] [tf_watcher]: my_sensor in odom: x=-1.58 y=0.29 z=0.16

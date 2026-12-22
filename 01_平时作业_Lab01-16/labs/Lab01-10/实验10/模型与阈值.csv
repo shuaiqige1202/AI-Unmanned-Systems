@@ -1,0 +1,7 @@
+model,conf,detections,labels,processed_fps,input
+yolov8n,0.3,4,bus person person person,17.04,bus.jpg
+yolov8n,0.5,4,bus person person person,18.65,bus.jpg
+yolov8n,0.7,4,bus person person person,17.66,bus.jpg
+yolov8s,0.3,5,bus person person person person,8.98,bus.jpg
+yolov8s,0.5,5,bus person person person person,9.1,bus.jpg
+yolov8s,0.7,4,bus person person person,9.4,bus.jpg

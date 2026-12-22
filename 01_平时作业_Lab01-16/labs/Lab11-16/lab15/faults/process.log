@@ -1,0 +1,14 @@
+{"t": 410.1, "event": "PATROL", "x": -1.48, "y": -0.5}
+[INFO] [1797402752.090604102] [park_mission]: Navigating to goal: -1.48 -0.5...
+{"t": 412.6, "event": "GOAL", "result": "arrived", "duration": 2.5}
+{"t": 412.6, "event": "PATROL", "x": -1.52, "y": 0.35}
+[INFO] [1797402754.566899802] [park_mission]: Navigating to goal: -1.52 0.35...
+{"t": 419.8, "event": "GOAL", "result": "arrived", "duration": 7.2}
+{"t": 419.8, "event": "RETURN", "x": -2.0, "y": -0.5}
+[INFO] [1797402761.839706408] [park_mission]: Navigating to goal: -2.0 -0.5...
+[INFO] [1797402768.961596764] [park_mission]: Canceling current task.
+{"t": 426.9, "event": "REACT", "class": "station", "track_id": "3", "robot_map_xy": [-1.8019482428640485, -0.39268361719214806], "stamp_sim": 426.9}
+{"t": 429.9, "event": "RETURN", "x": -2.0, "y": -0.5}
+[INFO] [1797402771.907024188] [park_mission]: Navigating to goal: -2.0 -0.5...
+{"t": 431.8, "event": "GOAL", "result": "arrived", "duration": 12.0}
+{"t": 431.8, "event": "DONE", "reports": 1, "merged": 1, "stale": 112}

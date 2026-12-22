@@ -1,0 +1,26 @@
+image_width: 1920
+image_height: 1440
+camera_name: lab09_replay
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [2069.20426,    0.     ,  921.84919,
+            0.     , 2070.23665,  651.88364,
+            0.     ,    0.     ,    1.     ]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [0.109931, 0.059586, -0.007142, -0.007782, -0.810603]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [1., 0., 0.,
+         0., 1., 0.,
+         0., 0., 1.]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [2111.14087,    0.     ,  909.76725,    0.     ,
+            0.     , 2117.02661,  643.87204,    0.     ,
+            0.     ,    0.     ,    1.     ,    0.     ]

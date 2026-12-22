@@ -1,0 +1,16 @@
+park_mission:
+  ros__parameters:
+    use_sim_time: true
+    # map 坐标，交替写 x、y（米）。末项由任务单独返航。
+    waypoints: [-1.48, -0.50, -1.52, 0.35]
+    home: [-2.0, -0.5]
+    # 只对列表中的目标类别反应
+    target_classes: ["station"]
+    # 丢弃超龄图像消息，单位秒
+    max_age: 0.8
+    # 上报后暂停时长，单位秒
+    pause_seconds: 3.0
+    # 航点超时，单位秒
+    timeout: 75.0
+    # 同类事件合并半径，单位米
+    merge_radius: 1.5

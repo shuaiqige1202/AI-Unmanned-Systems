@@ -1,0 +1,15 @@
+[bt_navigator-8] [INFO] [1797430366.415310909] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1797430366.419189775] [bt_navigator]: Begin navigating from current location (-1.72, -0.46) to (-1.52, 0.35)
+[controller_server-4] [ERROR] [1797430376.590789336] [controller_server]: Failed to make progress
+[controller_server-4] [INFO] [1797430376.609658032] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-4] [ERROR] [1797430386.860993202] [controller_server]: Failed to make progress
+[controller_server-4] [INFO] [1797430386.879521791] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-6] [INFO] [1797430386.880202631] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[controller_server-4] [ERROR] [1797430397.080115360] [controller_server]: Failed to make progress
+[controller_server-4] [INFO] [1797430397.099533304] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-4] [ERROR] [1797430407.454401347] [controller_server]: Failed to make progress
+[behavior_server-7] [INFO] [1797430407.470541634] [behavior_server]: Running spin
+[behavior_server-7] [INFO] [1797430407.470782504] [behavior_server]: Turning 1.57 for spin behavior.
+[behavior_server-7] [INFO] [1797430410.171163969] [behavior_server]: spin completed successfully
+[bt_navigator-8] [INFO] [1797430416.059475599] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1797430416.076225806] [bt_navigator]: Begin navigating from current location (-1.66, 0.18) to (-2.00, -0.50)

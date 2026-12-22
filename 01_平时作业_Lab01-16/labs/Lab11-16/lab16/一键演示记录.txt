@@ -1,0 +1,35 @@
+本轮结果保存在 /tmp/park_run_EynKd4
+[INFO] [1797404670.878425000] [spawn_entity]: Spawn Entity started
+[INFO] [1797404670.878644550] [spawn_entity]: Loading entity XML from file ./config/station.sdf
+[INFO] [1797404670.878941430] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[INFO] [1797404670.879083748] [spawn_entity]: Waiting for service /spawn_entity
+[INFO] [1797404672.134462956] [spawn_entity]: Calling service /spawn_entity
+[INFO] [1797404672.298138011] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [station]
+[INFO] [1797404672.843077012] [spawn_entity]: Spawn Entity started
+[INFO] [1797404672.843525634] [spawn_entity]: Loading entity XML from file ./config/distractor.sdf
+[INFO] [1797404672.844072385] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[INFO] [1797404672.844361798] [spawn_entity]: Waiting for service /spawn_entity
+[INFO] [1797404675.101230691] [spawn_entity]: Calling service /spawn_entity
+[INFO] [1797404675.329737674] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [distractor]
+[INFO] [launch]: All log files can be found below /tmp/park_run_EynKd4/log/2026-12-16-15-04-41-150097-star-A-701
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [python3-1]: process started with pid [703]
+[python3-1] {"t": 14.3, "event": "PATROL", "x": -1.48, "y": -0.5}
+[python3-1] [INFO] [1797404684.189414747] [park_mission]: Navigating to goal: -1.48 -0.5...
+[python3-1] [INFO] [1797404684.302184515] [park_mission]: Canceling current task.
+[python3-1] {"t": 14.4, "event": "REACT", "class": "station", "track_id": "1", "robot_map_xy": [-2.0, -0.5], "stamp_sim": 14.3}
+[python3-1] {"t": 17.4, "event": "PATROL", "x": -1.48, "y": -0.5}
+[python3-1] [INFO] [1797404687.291524686] [park_mission]: Navigating to goal: -1.48 -0.5...
+[python3-1] {"t": 18.9, "event": "GOAL", "result": "arrived", "duration": 4.6}
+[python3-1] {"t": 18.9, "event": "PATROL", "x": -1.52, "y": 0.35}
+[python3-1] [INFO] [1797404688.805576333] [park_mission]: Navigating to goal: -1.52 0.35...
+[python3-1] {"t": 27.2, "event": "GOAL", "result": "arrived", "duration": 8.3}
+[python3-1] {"t": 27.2, "event": "RETURN", "x": -2.0, "y": -0.5}
+[python3-1] [INFO] [1797404697.268260197] [park_mission]: Navigating to goal: -2.0 -0.5...
+[python3-1] {"t": 36.3, "event": "GOAL", "result": "arrived", "duration": 9.1}
+[python3-1] {"t": 36.3, "event": "DONE", "reports": 1, "merged": 5, "stale": 22}
+[INFO] [python3-1]: process has finished cleanly [pid 703]
+index,x,y,result,sim_seconds
+1,-1.48,-0.5,arrived,4.6
+2,-1.52,0.35,arrived,8.3
+3,-2.0,-0.5,arrived,9.1

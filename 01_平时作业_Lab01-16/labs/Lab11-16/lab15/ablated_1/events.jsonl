@@ -1,0 +1,19 @@
+{"t": 219.9, "event": "PATROL", "x": -1.48, "y": -0.5}
+{"t": 219.9, "event": "REACT", "class": "station", "track_id": "13", "robot_map_xy": [-1.9999999872407395, -0.5000001400257477], "stamp_sim": 219.9}
+{"t": 222.9, "event": "PATROL", "x": -1.48, "y": -0.5}
+{"t": 223.8, "event": "REACT", "class": "station", "track_id": "14", "robot_map_xy": [-1.9999999872407395, -0.5000001400257477], "stamp_sim": 223.7}
+{"t": 226.8, "event": "PATROL", "x": -1.48, "y": -0.5}
+{"t": 227.3, "event": "GOAL", "result": "arrived", "duration": 7.4}
+{"t": 227.3, "event": "PATROL", "x": -1.52, "y": 0.35}
+{"t": 234.7, "event": "GOAL", "result": "arrived", "duration": 7.4}
+{"t": 234.7, "event": "RETURN", "x": -2.0, "y": -0.5}
+{"t": 235.4, "event": "REACT", "class": "station", "track_id": "15", "robot_map_xy": [-1.6104231729323881, 0.13620693741044768], "stamp_sim": 235.3}
+{"t": 238.4, "event": "RETURN", "x": -2.0, "y": -0.5}
+{"t": 239.0, "event": "REACT", "class": "station", "track_id": "16", "robot_map_xy": [-1.599797022222468, 0.14671863863881304], "stamp_sim": 238.9}
+{"t": 242.0, "event": "RETURN", "x": -2.0, "y": -0.5}
+{"t": 247.5, "event": "REACT", "class": "station", "track_id": "17", "robot_map_xy": [-1.7785951479121138, -0.42443392999185275], "stamp_sim": 247.5}
+{"t": 250.5, "event": "RETURN", "x": -2.0, "y": -0.5}
+{"t": 252.1, "event": "REACT", "class": "station", "track_id": "18", "robot_map_xy": [-1.7780702710210774, -0.44873893061631487], "stamp_sim": 252.0}
+{"t": 255.1, "event": "RETURN", "x": -2.0, "y": -0.5}
+{"t": 255.4, "event": "GOAL", "result": "arrived", "duration": 20.7}
+{"t": 255.4, "event": "DONE", "reports": 6, "merged": 0, "stale": 0}

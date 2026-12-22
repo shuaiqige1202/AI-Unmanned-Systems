@@ -1,0 +1,16 @@
+2026-12-22T21:11:07+08:00
+[python3-1] {"t": 15.6, "event": "PATROL", "x": -1.48, "y": -0.5}
+[python3-1] {"t": 15.7, "event": "REACT", "class": "station", "track_id": "1", "robot_map_xy": [-2.000001429354217, -0.5000000263661109], "stamp_sim": 15.6}
+[python3-1] {"t": 18.7, "event": "PATROL", "x": -1.48, "y": -0.5}
+[python3-1] {"t": 20.1, "event": "GOAL", "result": "arrived", "duration": 4.5}
+[python3-1] {"t": 20.1, "event": "PATROL", "x": -1.52, "y": 0.35}
+[python3-1] {"t": 27.7, "event": "GOAL", "result": "arrived", "duration": 7.6}
+[python3-1] {"t": 27.7, "event": "RETURN", "x": -2.0, "y": -0.5}
+[python3-1] {"t": 36.6, "event": "GOAL", "result": "arrived", "duration": 8.9}
+[python3-1] {"t": 36.6, "event": "DONE", "reports": 1, "merged": 5, "stale": 0}
+index,x,y,result,sim_seconds
+1,-1.48,-0.5,arrived,4.5
+2,-1.52,0.35,arrived,7.6
+3,-2.0,-0.5,arrived,8.9
+巡检通过：三点到达，上报一次，图像已归档。
+复现通过，含副本准备共 41 秒。

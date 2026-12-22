@@ -1,0 +1,4 @@
+index,x,y,result,sim_seconds
+1,-1.48,-0.5,arrived,4.5
+2,-1.52,0.35,arrived,10.7
+3,-2.0,-0.5,arrived,9.0

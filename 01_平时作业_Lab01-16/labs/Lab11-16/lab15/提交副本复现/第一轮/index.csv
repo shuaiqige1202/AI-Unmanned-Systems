@@ -1,0 +1,2 @@
+stamp_sim,class,track_id,robot_x,robot_y,image,offset_ms,write_ms,status
+14.0,station,1,-2.0,-0.5,frame_14.000_1.jpg,-12.0,8.15,saved

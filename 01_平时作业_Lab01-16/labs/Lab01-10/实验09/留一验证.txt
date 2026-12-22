@@ -1,0 +1,12 @@
+photos/01.png  fx=2109.39  fy=2108.27  RMS=0.983 px
+photos/02.png  fx=2096.71  fy=2099.65  RMS=1.715 px
+photos/03.png  fx=2140.39  fy=2141.64  RMS=2.550 px
+photos/04.png  fx=2131.68  fy=2134.59  RMS=1.915 px
+photos/05.png  fx=2088.08  fy=2088.96  RMS=1.762 px
+photos/06.png  fx=2170.93  fy=2164.73  RMS=4.024 px
+photos/07.png  fx=2109.71  fy=2108.89  RMS=0.408 px
+photos/08.png  fx=2086.66  fy=2087.16  RMS=1.449 px
+photos/09.png  fx=2085.49  fy=2083.99  RMS=2.323 px
+photos/10.png  fx=2100.26  fy=2097.56  RMS=1.175 px
+photos/11.png  fx=2109.87  fy=2109.11  RMS=0.361 px
+Median=1.715 px   Max=4.024 px

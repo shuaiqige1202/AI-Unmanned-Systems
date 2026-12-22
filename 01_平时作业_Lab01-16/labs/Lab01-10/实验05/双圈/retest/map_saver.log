@@ -1,0 +1,32 @@
+[INFO] [1797428199.926857439] [map_saver]:
+	map_saver lifecycle node launched.
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1797428199.926990270] [map_saver]: Creating
+[INFO] [1797428199.927057057] [map_saver]: Configuring
+[INFO] [1797428199.927666243] [map_saver]: Saving map from 'map' topic to 'lap1' file
+[WARN] [1797428199.927681862] [map_saver]: Free threshold unspecified. Setting it to default value: 0.250000
+[WARN] [1797428199.927692659] [map_saver]: Occupied threshold unspecified. Setting it to default value: 0.650000
+[WARN] [1797428199.939326396] [map_io]: Image format unspecified. Setting it to: pgm
+[INFO] [1797428199.939382449] [map_io]: Received a 112 X 103 map @ 0.05 m/pix
+[INFO] [1797428199.957077027] [map_io]: Writing map occupancy data to lap1.pgm
+[INFO] [1797428199.957361788] [map_io]: Writing map metadata to lap1.yaml
+[INFO] [1797428199.957458895] [map_io]: Map saved
+[INFO] [1797428199.957464695] [map_saver]: Map saved successfully
+[INFO] [1797428199.957783038] [map_saver]: Destroying
+[INFO] [1797428440.790410310] [map_saver]:
+	map_saver lifecycle node launched.
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1797428440.790484642] [map_saver]: Creating
+[INFO] [1797428440.790510044] [map_saver]: Configuring
+[INFO] [1797428440.790978850] [map_saver]: Saving map from 'map' topic to 'lap2' file
+[WARN] [1797428440.790996163] [map_saver]: Free threshold unspecified. Setting it to default value: 0.250000
+[WARN] [1797428440.791001444] [map_saver]: Occupied threshold unspecified. Setting it to default value: 0.650000
+[WARN] [1797428442.740532690] [map_io]: Image format unspecified. Setting it to: pgm
+[INFO] [1797428442.740632550] [map_io]: Received a 112 X 103 map @ 0.05 m/pix
+[INFO] [1797428442.774420152] [map_io]: Writing map occupancy data to lap2.pgm
+[INFO] [1797428442.775445814] [map_io]: Writing map metadata to lap2.yaml
+[INFO] [1797428442.775805845] [map_io]: Map saved
+[INFO] [1797428442.775834882] [map_saver]: Map saved successfully
+[INFO] [1797428442.781102336] [map_saver]: Destroying

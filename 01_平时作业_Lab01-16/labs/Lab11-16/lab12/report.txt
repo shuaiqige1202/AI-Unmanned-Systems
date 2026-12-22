@@ -1,0 +1,10 @@
+/report
+{
+  "class": "station",
+  "track_id": "13",
+  "robot_map_xy": [
+    -1.9999999872407395,
+    -0.5000001400257477
+  ],
+  "stamp_sim": 219.9
+}

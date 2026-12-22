@@ -1,0 +1,9 @@
+{"trial": 1, "confirm": 3, "fault": "", "stop_s": null, "nav_s": 9.351, "state": "arrived", "ok": true, "x": 0.26993, "y": 0.789624, "yaw": 1.25251}
+{"trial": 2, "confirm": 1, "fault": "", "stop_s": null, "nav_s": 9.341, "state": "arrived", "ok": true, "x": 0.259497, "y": 0.801225, "yaw": 1.24105}
+{"trial": 3, "confirm": 3, "fault": "", "stop_s": null, "nav_s": 9.589, "state": "arrived", "ok": true, "x": 0.271574, "y": 0.796196, "yaw": 1.25225}
+{"trial": 4, "confirm": 1, "fault": "", "stop_s": null, "nav_s": 9.267, "state": "arrived", "ok": true, "x": 0.260115, "y": 0.80053, "yaw": 1.23932}
+{"trial": 5, "confirm": 3, "fault": "", "stop_s": null, "nav_s": 9.489, "state": "arrived", "ok": true, "x": 0.273371, "y": 0.801152, "yaw": 1.25155}
+{"trial": 6, "confirm": 1, "fault": "", "stop_s": null, "nav_s": 9.19, "state": "arrived", "ok": true, "x": 0.264016, "y": 0.793879, "yaw": 1.24698}
+{"trial": 7, "confirm": 3, "fault": "image", "stop_s": 0.797, "nav_s": 10.469, "state": "arrived", "ok": true, "x": 0.271129, "y": 0.802135, "yaw": 1.25138}
+{"trial": 8, "confirm": 3, "fault": "scan", "stop_s": 0.703, "nav_s": 10.756, "state": "arrived", "ok": true, "x": 0.273394, "y": 0.800757, "yaw": 1.25375}
+{"trial": 9, "confirm": 3, "fault": "odom", "stop_s": 0.772, "nav_s": 10.362, "state": "arrived", "ok": true, "x": 0.271067, "y": 0.794415, "yaw": 1.25155}

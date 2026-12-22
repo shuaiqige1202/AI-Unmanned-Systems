@@ -1,0 +1,10 @@
+[python3-1] {"t": 18.1, "event": "PATROL", "x": -1.48, "y": -0.5}
+[python3-1] {"t": 19.6, "event": "GOAL", "result": "arrived", "duration": 1.5}
+[python3-1] {"t": 19.6, "event": "REACT", "class": "station", "track_id": "2", "robot_map_xy": [-1.723209940252023, -0.4978211778902316], "stamp_sim": 19.6}
+[python3-1] {"t": 22.6, "event": "PATROL", "x": -1.52, "y": 0.35}
+[python3-1] {"t": 31.7, "event": "GOAL", "result": "arrived", "duration": 9.1}
+[python3-1] {"t": 31.7, "event": "RETURN", "x": -2.0, "y": -0.5}
+[python3-1] {"t": 40.9, "event": "GOAL", "result": "arrived", "duration": 9.2}
+[python3-1] {"t": 40.9, "event": "DONE", "reports": 1, "merged": 5, "stale": 0}
+巡检通过：三点到达，上报一次，图像已归档。
+real	0m45.509s

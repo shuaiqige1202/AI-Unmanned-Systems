@@ -1,0 +1,9 @@
+{"t": 11.7, "event": "PATROL", "x": -1.48, "y": -0.5}
+{"t": 12.7, "event": "REACT", "class": "station", "track_id": "1", "robot_map_xy": [-1.9999921008266575, -0.4999999946276253], "stamp_sim": 11.8}
+{"t": 15.7, "event": "PATROL", "x": -1.48, "y": -0.5}
+{"t": 17.2, "event": "GOAL", "result": "arrived", "duration": 5.5}
+{"t": 17.2, "event": "PATROL", "x": -1.52, "y": 0.35}
+{"t": 34.9, "event": "GOAL", "result": "arrived", "duration": 17.7}
+{"t": 34.9, "event": "RETURN", "x": -2.0, "y": -0.5}
+{"t": 44.1, "event": "GOAL", "result": "arrived", "duration": 9.2}
+{"t": 44.1, "event": "DONE", "reports": 1, "merged": 5, "stale": 0}

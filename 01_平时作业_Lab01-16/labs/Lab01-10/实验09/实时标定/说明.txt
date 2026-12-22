@@ -1,0 +1,10 @@
+Lab 09 · 笔记本相机实时标定
+
+本机 USB2.0 HD UVC WebCam，640 × 480，9 × 6 内角点。通过 PipeWire、GStreamer 获取图像，转为 mono8，由 ROS 2 Humble 本地 /image_raw 话题传给 camera_calibration 的 MonoCalibrator。预览程序在官方采样条件满足时自动计算，未向设备写入配置。只保留角点、参数与数值记录。
+
+两次连续采集分别录取 32 和 8 组，第二次从已保存角点恢复前 32 组的姿态参数。每组 54 点，共 2160 点。官方 goodenough 条件为姿态覆盖均达标或录取不少于 40 组。本次凭样本数达到条件。X 84.0%，Y 100%，Size 100%，Skew 51.6%。可以继续增加横向靠边、倾斜幅度较大的视角，以改善边缘约束。
+针孔模型，D 的顺序为 k1、k2、p1、p2、k3。K 与 D 只用于该设备和分辨率。RMS 为拟合残差，不代表真实测距精度。棋盘未实测边长，以格为单位。此前 1920 × 1440 的实拍照片属于独立实验，不混用两组角点。
+
+复核方法
+在此目录执行 PYTHONNOUSERSITE=1 python3 recheck_live.py，用 OpenCV 从角点独立计算并比较 K、D。加载 ROS 2 Humble、安装 camera_calibration 后运行 python3 verify_ros.py 可另行检查采样条件与 ROS YAML。
+如要重新采集，复制 continue_live.py 至空目录，在有桌面的 Ubuntu 系统上安装 GStreamer PipeWire 插件、ROS 2 Humble、cv_bridge、camera_calibration、OpenCV。关闭占用摄像头的程序，加载 ROS 环境后设置 ROS_LOCALHOST_ONLY=1，使用独立 ROS_DOMAIN_ID。通过 pw-cli ls Node 找到本机 Video/Source 对应的数字编号，执行 python3 continue_live.py 编号。仅在同一摄像头、分辨率及棋盘下才可追加 --resume 恢复角点。Q 或 Esc 停止，默认每轮 140 秒。请勿在原数据目录重新采集。

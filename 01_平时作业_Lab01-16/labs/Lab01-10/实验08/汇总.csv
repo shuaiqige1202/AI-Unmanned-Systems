@@ -1,0 +1,3 @@
+group,max_vel_x,goals,reached,rate,mean_s,p95_s
+A,0.18,12,12,1.0,12.09,31.59
+B,0.27,12,12,1.0,7.78,14.03

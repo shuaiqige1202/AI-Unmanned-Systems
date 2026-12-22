@@ -1,0 +1,4 @@
+stage,seconds,frames,reports,mission_alive,last_event
+backdated_2s,6,112,0,True,[PATROL] waypoint 2 | reports 0
+detector_stopped,4,0,0,True,[RETURN] waypoint 3 | reports 0
+detector_restarted_fresh,8,153,1,True,[REACT] waypoint 3 | reports 1

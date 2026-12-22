@@ -1,0 +1,15 @@
+{"text": "请领我去看公交车海报", "truth": "bus", "pred": "bus"}
+{"text": "我选公共汽车那一幅", "truth": "bus", "pred": "bus"}
+{"text": "开到巴士照片跟前", "truth": "bus", "pred": "bus"}
+{"text": "带路去看狗狗图片", "truth": "dog", "pred": "unknown"}
+{"text": "去画着小狗的地方", "truth": "dog", "pred": "dog"}
+{"text": "请停在犬类图片前面", "truth": "dog", "pred": "dog"}
+{"text": "去橙子图片那里看看", "truth": "orange", "pred": "orange"}
+{"text": "请到橘子海报前停下", "truth": "orange", "pred": "orange"}
+{"text": "想看橙子展板", "truth": "orange", "pred": "orange"}
+{"text": "朝矿泉水瓶展板走", "truth": "bottle", "pred": "bottle"}
+{"text": "带我去看瓶装水", "truth": "bottle", "pred": "bottle"}
+{"text": "水瓶照片在哪儿", "truth": "bottle", "pred": "bottle"}
+{"text": "去找一把椅子", "truth": "unknown", "pred": "unknown"}
+{"text": "别去狗狗展板", "truth": "unknown", "pred": "unknown"}
+{"text": "先找公交车再找橙子", "truth": "unknown", "pred": "unknown"}

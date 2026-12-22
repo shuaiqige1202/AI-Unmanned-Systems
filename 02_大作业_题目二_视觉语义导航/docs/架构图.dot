@@ -1,0 +1,7 @@
+digraph NAV {
+graph [rankdir=TB, bgcolor="white", nodesep=.24, ranksep=.35,dpi=155,pad=.12]
+node [shape=box,style="rounded,filled",fillcolor="#e9f3f2",fontname="Noto Sans CJK SC",fontsize=12,color="#66a39b",margin=".13,.09"]
+edge [fontname="Noto Sans CJK SC",fontsize=10,color="#496274",fontcolor="#264553"]
+user[label="中文指令"];llm[label="Qwen2.5\n类别约束与拒识"]; yolo[label="YOLOv8n\n筛选类别、提取框中心"]; ctrl[label="状态机与视觉伺服\n搜索 → 确认 → 靠近 → 停车",fillcolor="#164353",fontcolor="white"];sim[label="Gazebo / Waffle Pi\n三块带碰撞体的纹理展板"]; score[label="独立评估\n预期标签与终点真值",fillcolor="#fff1d8"]; 
+user -> llm;llm -> ctrl[label="目标类别"];yolo -> ctrl[label="检测框与置信度"];ctrl -> sim[label="/cmd_vel"]; sim -> yolo[label="/camera/image_raw"];sim -> ctrl[label="/scan  /odom"];sim->score[label="gz model -p"];ctrl->score[label="状态与耗时"];{rank=same; llm; yolo}{rank=same;sim;score}
+}

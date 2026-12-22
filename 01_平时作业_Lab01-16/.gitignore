@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.ros_cv/
+.env
+*.zip
+*.part.*
+*.gguf
+labs/Lab11-16/lab11/camera_bag/*.db3
+labs/Lab01-10/实验09/photos/04.png
+labs/Lab01-10/实验09/photos/10.png
+labs/Lab01-10/实验09/corners/04.jpg
+labs/Lab01-10/实验09/corners/10.jpg

@@ -1,0 +1,7 @@
+models/qwen.gguf
+models/qwen.part.*
+.venv/
+__pycache__/
+*.pyc
+.~*
+~$*

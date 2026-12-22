@@ -1,0 +1,7 @@
+[INFO] [1797427798.053661839] [rviz2]: Setting estimate pose: Frame:map, Position(-0.499993, 2, 0), Orientation(0, 0, -0.707108, 0.707105) = Angle: -1.5708
+[INFO] [1797427809.252375798] [rviz2]: Setting estimate pose: Frame:map, Position(-2, -0.499993, 0), Orientation(0, 0, -1.84125e-06, 1) = Angle: -3.6825e-06
+[amcl-2] [INFO] [1797427798.054020223] [amcl]: Setting pose (67.000000): -0.500 2.000 -1.571
+[amcl-2] [INFO] [1797427809.252802810] [amcl]: Setting pose (78.000000): -2.000 -0.500 -0.000
+[bt_navigator-8] [INFO] [1797427821.337243306] [bt_navigator]: Begin navigating from current location (-1.95, -0.48) to (-2.00, 0.50)
+[controller_server-4] [INFO] [1797427829.563367702] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1797427829.597738553] [bt_navigator]: Goal succeeded

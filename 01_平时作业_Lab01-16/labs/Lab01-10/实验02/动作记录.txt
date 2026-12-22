@@ -1,0 +1,36 @@
+Waiting for an action server to become available...
+Sending goal:
+     order: 5
+
+Goal accepted with ID: 20a61cc6476948b181b8e61591a3e4e2
+
+Feedback:
+    sequence:
+- 0
+- 1
+- 1
+
+Feedback:
+    sequence:
+- 0
+- 1
+- 1
+- 2
+
+Feedback:
+    sequence:
+- 0
+- 1
+- 1
+- 2
+- 3
+
+Result:
+    sequence:
+- 0
+- 1
+- 1
+- 2
+- 3
+
+Goal finished with status: SUCCEEDED

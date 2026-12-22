@@ -1,0 +1,9 @@
+运行环境为 ROS 2 Humble、TurtleBot3 Waffle Pi、Gazebo Classic、slam_toolbox、Nav2 map_saver_cli、python3-pexpect。仅用于独立仿真。地图每格 5 cm。两圈走同一正方形，每边约 3.16 米。由程序读取 /odom 并通过伪终端向 teleop_keyboard 发送 w、a、d、s 等按键。此处为自动操作键盘节点，未认定为学生现场手动驾驶。
+
+复现时把本目录复制到新的空工作区，以下每个终端均在副本中加载 ROS 环境，设置相同的独立 ROS_DOMAIN_ID 与 TURTLEBOT3_MODEL=waffle_pi。确保 Gazebo 有课程模型路径，关闭其他仿真。使用不同副本保留原始地图。
+1. ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py x_pose:=-1.58 y_pose:=-1.58
+2. ros2 launch slam_toolbox online_async_launch.py use_sim_time:=True slam_params_file:="$PWD/slam.yaml"
+3. 里程计就绪且机器人朝向正 x 后，运行 python3 teleop_laps.py，再运行 python3 compare.py。每圈会在当前目录保存一对 PGM 和 YAML。若课程启动文件固定出生点，可单独启动 gzserver、robot_state_publisher，再用 spawn_entity.py 指定位姿。
+4. map1.png 是第一次建图途中 RViz 画面。compare.py 根据各自 YAML 原点将占据格中心转换到地图坐标系，双向统计最近邻距离。第二圈沿用第一圈数据，度量的是地图变化，并非独立真值误差。里程计漂移会让同一面墙出现重影，回环约束可利用重访地标纠正累计误差。仅凭地图边缘重合不能断定某帧触发回环。
+
+5. 修复终端读取后连续复跑的文件见 retest。在双圈目录运行 python3 compare.py retest 复算第二次对照。采用系统 Matplotlib 时运行 PYTHONNOUSERSITE=1 python3 plot.py 重绘首轮叠加图。
